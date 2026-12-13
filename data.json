@@ -96950,6 +96950,16 @@
     "dataRange": "2–5"
   },
   {
+    "country": "Jihoafrická republika",
+    "data": "20 GB",
+    "validity": "30",
+    "price_usd": "$35.99",
+    "provider": "Mobimatter",
+    "validityRange": "15–30",
+    "affiliate": "https://mobimatter.com/travel-esim/nextlink-south-africa-20-gb-esim#esimmonster",
+    "dataRange": "11–20"
+  },
+  {
     "country": "Mexiko",
     "data": "5 GB",
     "validity": "30",
@@ -97168,6 +97178,16 @@
     "validityRange": "15–30",
     "affiliate": "https://mobimatter.com/travel-esim/airalo-oman-5-gb-esim#esimmonster",
     "dataRange": "2–5"
+  },
+  {
+    "country": "Jihoafrická republika",
+    "data": "10 GB",
+    "validity": "30",
+    "price_usd": "$19.99",
+    "provider": "Mobimatter",
+    "validityRange": "15–30",
+    "affiliate": "https://mobimatter.com/travel-esim/nextlink-south-africa-10-gb-esim#esimmonster",
+    "dataRange": "6–10"
   },
   {
     "country": "Bahrajn",
@@ -101547,6 +101567,16 @@
     "provider": "Mobimatter",
     "validityRange": "15–30",
     "affiliate": "https://mobimatter.com/travel-esim/sparks-bahrain-2-gb-esim#esimmonster",
+    "dataRange": "2–5"
+  },
+  {
+    "country": "Jihoafrická republika",
+    "data": "5 GB",
+    "validity": "21",
+    "price_usd": "$11.49",
+    "provider": "Mobimatter",
+    "validityRange": "15–30",
+    "affiliate": "https://mobimatter.com/travel-esim/nextlink-south-africa-5-gb-esim#esimmonster",
     "dataRange": "2–5"
   },
   {
@@ -105948,6 +105978,16 @@
     "validityRange": "15–30",
     "affiliate": "https://mobimatter.com/travel-esim/airalo-nicaragua-10-gb-esim#esimmonster",
     "dataRange": "6–10"
+  },
+  {
+    "country": "Jihoafrická republika",
+    "data": "3 GB",
+    "validity": "15",
+    "price_usd": "$7.99",
+    "provider": "Mobimatter",
+    "validityRange": "15–30",
+    "affiliate": "https://mobimatter.com/travel-esim/nextlink-south-africa-3-gb-esim#esimmonster",
+    "dataRange": "2–5"
   },
   {
     "country": "Argentina",
@@ -131650,6 +131690,16 @@
     "dataRange": "≤1"
   },
   {
+    "country": "Jihoafrická republika",
+    "data": "1 GB",
+    "validity": "7",
+    "price_usd": "$3.49",
+    "provider": "Mobimatter",
+    "validityRange": "1–7",
+    "affiliate": "https://mobimatter.com/travel-esim/nextlink-south-africa-1-gb-esim#esimmonster",
+    "dataRange": "≤1"
+  },
+  {
     "country": "Filipíny",
     "data": "1 GB",
     "validity": "7",
@@ -142900,6 +142950,36 @@
     "dataRange": "≤1"
   },
   {
+    "country": "Turecko",
+    "data": "5 GB",
+    "validity": "15",
+    "price_usd": "$3.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
+    "country": "Antigua a Barbuda",
+    "data": "3 GB",
+    "validity": "7",
+    "price_usd": "$47.99",
+    "provider": "Global YO",
+    "validityRange": "1–7",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
+    "country": "Gruzie",
+    "data": "3 GB",
+    "validity": "30",
+    "price_usd": "$79.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
     "country": "Singapur",
     "data": "3 GB",
     "validity": "30",
@@ -142910,12 +142990,12 @@
     "dataRange": "2–5"
   },
   {
-    "country": "Turecko",
-    "data": "5 GB",
-    "validity": "15",
-    "price_usd": "$3.99",
+    "country": "Alžírsko",
+    "data": "3 GB",
+    "validity": "3",
+    "price_usd": "$9.99",
     "provider": "Global YO",
-    "validityRange": "15–30",
+    "validityRange": "1–7",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "2–5"
   },
@@ -142930,16 +143010,6 @@
     "dataRange": "≤1"
   },
   {
-    "country": "Alžírsko",
-    "data": "3 GB",
-    "validity": "3",
-    "price_usd": "$9.99",
-    "provider": "Global YO",
-    "validityRange": "1–7",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
     "country": "Andorra",
     "data": "10 GB",
     "validity": "30",
@@ -142948,16 +143018,6 @@
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "6–10"
-  },
-  {
-    "country": "Antigua a Barbuda",
-    "data": "3 GB",
-    "validity": "7",
-    "price_usd": "$47.99",
-    "provider": "Global YO",
-    "validityRange": "1–7",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
   },
   {
     "country": "Argentina",
@@ -142986,16 +143046,6 @@
     "price_usd": "$15.29",
     "provider": "Global YO",
     "validityRange": "1–7",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
-    "country": "Gruzie",
-    "data": "3 GB",
-    "validity": "30",
-    "price_usd": "$79.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "2–5"
   },
@@ -143050,6 +143100,16 @@
     "dataRange": "2–5"
   },
   {
+    "country": "Irsko",
+    "data": "1 GB",
+    "validity": "3",
+    "price_usd": "$3.89",
+    "provider": "Global YO",
+    "validityRange": "1–7",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "≤1"
+  },
+  {
     "country": "Kolumbie",
     "data": "3 GB",
     "validity": "15",
@@ -143070,30 +143130,10 @@
     "dataRange": "2–5"
   },
   {
-    "country": "Irsko",
-    "data": "1 GB",
-    "validity": "3",
-    "price_usd": "$3.89",
-    "provider": "Global YO",
-    "validityRange": "1–7",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "≤1"
-  },
-  {
     "country": "Senegal",
     "data": "3 GB",
     "validity": "7",
     "price_usd": "$34.19",
-    "provider": "Global YO",
-    "validityRange": "1–7",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
-    "country": "Thajsko",
-    "data": "3 GB",
-    "validity": "3",
-    "price_usd": "$7.99",
     "provider": "Global YO",
     "validityRange": "1–7",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
@@ -143120,36 +143160,6 @@
     "dataRange": "21–50"
   },
   {
-    "country": "Antigua a Barbuda",
-    "data": "20 GB",
-    "validity": "30",
-    "price_usd": "$48.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "11–20"
-  },
-  {
-    "country": "Spojené státy",
-    "data": "100 GB",
-    "validity": "60",
-    "price_usd": "$69.99",
-    "provider": "Global YO",
-    "validityRange": "31–90",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "50+"
-  },
-  {
-    "country": "Antigua a Barbuda",
-    "data": "3 GB",
-    "validity": "3",
-    "price_usd": "$26.99",
-    "provider": "Global YO",
-    "validityRange": "1–7",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
     "country": "Ázerbájdžán",
     "data": "20 GB",
     "validity": "30",
@@ -143160,30 +143170,10 @@
     "dataRange": "11–20"
   },
   {
-    "country": "Barbados",
-    "data": "10 GB",
-    "validity": "30",
-    "price_usd": "$26.34",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "6–10"
-  },
-  {
-    "country": "Botswana",
-    "data": "10 GB",
-    "validity": "30",
-    "price_usd": "$39.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "6–10"
-  },
-  {
-    "country": "Řecko",
+    "country": "Antigua a Barbuda",
     "data": "3 GB",
-    "validity": "7",
-    "price_usd": "$15.74",
+    "validity": "3",
+    "price_usd": "$26.99",
     "provider": "Global YO",
     "validityRange": "1–7",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
@@ -143198,6 +143188,56 @@
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "2–5"
+  },
+  {
+    "country": "Botswana",
+    "data": "10 GB",
+    "validity": "30",
+    "price_usd": "$39.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "6–10"
+  },
+  {
+    "country": "Barbados",
+    "data": "10 GB",
+    "validity": "30",
+    "price_usd": "$26.34",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "6–10"
+  },
+  {
+    "country": "Antigua a Barbuda",
+    "data": "20 GB",
+    "validity": "30",
+    "price_usd": "$48.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "11–20"
+  },
+  {
+    "country": "Řecko",
+    "data": "3 GB",
+    "validity": "7",
+    "price_usd": "$15.74",
+    "provider": "Global YO",
+    "validityRange": "1–7",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
+    "country": "Spojené státy",
+    "data": "100 GB",
+    "validity": "60",
+    "price_usd": "$69.99",
+    "provider": "Global YO",
+    "validityRange": "31–90",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "50+"
   },
   {
     "country": "Malawi",
@@ -143250,16 +143290,6 @@
     "dataRange": "50+"
   },
   {
-    "country": "Nový Zéland",
-    "data": "3 GB",
-    "validity": "7",
-    "price_usd": "$16.99",
-    "provider": "Global YO",
-    "validityRange": "1–7",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
     "country": "Portugalsko",
     "data": "5 GB",
     "validity": "15",
@@ -143280,16 +143310,6 @@
     "dataRange": "≤1"
   },
   {
-    "country": "Tchaj-wan",
-    "data": "3 GB",
-    "validity": "3",
-    "price_usd": "$9.99",
-    "provider": "Global YO",
-    "validityRange": "1–7",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
     "country": "Uruguay",
     "data": "5 GB",
     "validity": "15",
@@ -143300,10 +143320,10 @@
     "dataRange": "2–5"
   },
   {
-    "country": "Argentina",
+    "country": "Tchaj-wan",
     "data": "3 GB",
     "validity": "3",
-    "price_usd": "$19.99",
+    "price_usd": "$9.99",
     "provider": "Global YO",
     "validityRange": "1–7",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
@@ -143320,6 +143340,16 @@
     "dataRange": "≤1"
   },
   {
+    "country": "Indie",
+    "data": "50 GB",
+    "validity": "45",
+    "price_usd": "$48.99",
+    "provider": "Global YO",
+    "validityRange": "31–90",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "21–50"
+  },
+  {
     "country": "Barbados",
     "data": "50 GB",
     "validity": "45",
@@ -143328,6 +143358,16 @@
     "validityRange": "31–90",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "21–50"
+  },
+  {
+    "country": "Argentina",
+    "data": "3 GB",
+    "validity": "3",
+    "price_usd": "$19.99",
+    "provider": "Global YO",
+    "validityRange": "1–7",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
   },
   {
     "country": "Gibraltar",
@@ -143348,16 +143388,6 @@
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "2–5"
-  },
-  {
-    "country": "Indie",
-    "data": "50 GB",
-    "validity": "45",
-    "price_usd": "$48.99",
-    "provider": "Global YO",
-    "validityRange": "31–90",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "21–50"
   },
   {
     "country": "Maledivy",
@@ -143400,10 +143430,20 @@
     "dataRange": "2–5"
   },
   {
-    "country": "Srí Lanka",
+    "country": "Mexiko",
+    "data": "3 GB",
+    "validity": "15",
+    "price_usd": "$9.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
+    "country": "Argentina",
     "data": "3 GB",
     "validity": "7",
-    "price_usd": "$16.99",
+    "price_usd": "$35.99",
     "provider": "Global YO",
     "validityRange": "1–7",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
@@ -143426,16 +143466,6 @@
     "price_usd": "$49.99",
     "provider": "Global YO",
     "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
-    "country": "Argentina",
-    "data": "3 GB",
-    "validity": "7",
-    "price_usd": "$35.99",
-    "provider": "Global YO",
-    "validityRange": "1–7",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "2–5"
   },
@@ -143540,16 +143570,6 @@
     "dataRange": "2–5"
   },
   {
-    "country": "Mexiko",
-    "data": "3 GB",
-    "validity": "15",
-    "price_usd": "$9.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
     "country": "Nizozemsko",
     "data": "1 GB",
     "validity": "3",
@@ -143580,40 +143600,10 @@
     "dataRange": "6–10"
   },
   {
-    "country": "Srí Lanka",
-    "data": "3 GB",
-    "validity": "15",
-    "price_usd": "$26.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
-    "country": "Argentina",
-    "data": "3 GB",
-    "validity": "15",
-    "price_usd": "$57.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
     "country": "Ázerbájdžán",
     "data": "3 GB",
     "validity": "15",
     "price_usd": "$41.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
-    "country": "Thajsko",
-    "data": "3 GB",
-    "validity": "15",
-    "price_usd": "$4.99",
     "provider": "Global YO",
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
@@ -143640,12 +143630,22 @@
     "dataRange": "2–5"
   },
   {
-    "country": "Bosna a Hercegovina",
+    "country": "Kanada",
     "data": "3 GB",
     "validity": "7",
-    "price_usd": "$20.99",
+    "price_usd": "$24.99",
     "provider": "Global YO",
     "validityRange": "1–7",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
+    "country": "Argentina",
+    "data": "3 GB",
+    "validity": "15",
+    "price_usd": "$57.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "2–5"
   },
@@ -143660,12 +143660,12 @@
     "dataRange": "2–5"
   },
   {
-    "country": "Kanada",
+    "country": "Srí Lanka",
     "data": "3 GB",
-    "validity": "7",
-    "price_usd": "$24.99",
+    "validity": "15",
+    "price_usd": "$26.99",
     "provider": "Global YO",
-    "validityRange": "1–7",
+    "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "2–5"
   },
@@ -143730,10 +143730,10 @@
     "dataRange": "2–5"
   },
   {
-    "country": "San Marino",
+    "country": "Francouzská Polynésie",
     "data": "3 GB",
     "validity": "15",
-    "price_usd": "$7.99",
+    "price_usd": "$49.99",
     "provider": "Global YO",
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
@@ -143748,6 +143748,26 @@
     "validityRange": "91+",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "50+"
+  },
+  {
+    "country": "San Marino",
+    "data": "3 GB",
+    "validity": "15",
+    "price_usd": "$7.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
+    "country": "Brazílie",
+    "data": "3 GB",
+    "validity": "7",
+    "price_usd": "$31.99",
+    "provider": "Global YO",
+    "validityRange": "1–7",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
   },
   {
     "country": "Andorra",
@@ -143780,20 +143800,10 @@
     "dataRange": "50+"
   },
   {
-    "country": "Brazílie",
-    "data": "3 GB",
-    "validity": "7",
-    "price_usd": "$31.99",
-    "provider": "Global YO",
-    "validityRange": "1–7",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
-    "country": "Kambodža",
+    "country": "Mayotte",
     "data": "3 GB",
     "validity": "15",
-    "price_usd": "$54.99",
+    "price_usd": "$8.99",
     "provider": "Global YO",
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
@@ -143826,16 +143836,6 @@
     "price_usd": "$7.49",
     "provider": "Global YO",
     "validityRange": "1–7",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
-    "country": "Francouzská Polynésie",
-    "data": "3 GB",
-    "validity": "15",
-    "price_usd": "$49.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "2–5"
   },
@@ -143900,16 +143900,6 @@
     "dataRange": "2–5"
   },
   {
-    "country": "Mayotte",
-    "data": "3 GB",
-    "validity": "15",
-    "price_usd": "$8.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
     "country": "Moldavsko",
     "data": "1 GB",
     "validity": "3",
@@ -143960,16 +143950,6 @@
     "dataRange": "2–5"
   },
   {
-    "country": "Brazílie",
-    "data": "3 GB",
-    "validity": "15",
-    "price_usd": "$50.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
     "country": "Estonsko",
     "data": "3 GB",
     "validity": "3",
@@ -143988,16 +143968,6 @@
     "validityRange": "1–7",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "≤1"
-  },
-  {
-    "country": "Srí Lanka",
-    "data": "3 GB",
-    "validity": "30",
-    "price_usd": "$39.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
   },
   {
     "country": "Súdán",
@@ -144030,12 +144000,32 @@
     "dataRange": "11–20"
   },
   {
+    "country": "Brazílie",
+    "data": "3 GB",
+    "validity": "15",
+    "price_usd": "$50.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
     "country": "Súdán",
     "data": "5 GB",
     "validity": "15",
     "price_usd": "$27.99",
     "provider": "Global YO",
     "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
+    "country": "Kolumbie",
+    "data": "3 GB",
+    "validity": "3",
+    "price_usd": "$17.99",
+    "provider": "Global YO",
+    "validityRange": "1–7",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "2–5"
   },
@@ -144048,16 +144038,6 @@
     "validityRange": "1–7",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "≤1"
-  },
-  {
-    "country": "Albánie",
-    "data": "3 GB",
-    "validity": "30",
-    "price_usd": "$52.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
   },
   {
     "country": "Brazílie",
@@ -144098,16 +144078,6 @@
     "validityRange": "1–7",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "≤1"
-  },
-  {
-    "country": "Kolumbie",
-    "data": "3 GB",
-    "validity": "3",
-    "price_usd": "$17.99",
-    "provider": "Global YO",
-    "validityRange": "1–7",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
   },
   {
     "country": "Kolumbie",
@@ -144250,16 +144220,6 @@
     "dataRange": "21–50"
   },
   {
-    "country": "Srí Lanka",
-    "data": "1 GB",
-    "validity": "3",
-    "price_usd": "$3.99",
-    "provider": "Global YO",
-    "validityRange": "1–7",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "≤1"
-  },
-  {
     "country": "Rakousko",
     "data": "100 GB",
     "validity": "60",
@@ -144270,10 +144230,20 @@
     "dataRange": "50+"
   },
   {
-    "country": "Thajsko",
+    "country": "Srí Lanka",
+    "data": "1 GB",
+    "validity": "3",
+    "price_usd": "$3.99",
+    "provider": "Global YO",
+    "validityRange": "1–7",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "≤1"
+  },
+  {
+    "country": "Lucembursko",
     "data": "3 GB",
-    "validity": "30",
-    "price_usd": "$32.99",
+    "validity": "15",
+    "price_usd": "$7.99",
     "provider": "Global YO",
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
@@ -144310,32 +144280,12 @@
     "dataRange": "2–5"
   },
   {
-    "country": "Jersey",
-    "data": "3 GB",
-    "validity": "15",
-    "price_usd": "$7.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
     "country": "Kazachstán",
     "data": "3 GB",
     "validity": "3",
     "price_usd": "$8.99",
     "provider": "Global YO",
     "validityRange": "1–7",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
-    "country": "Lucembursko",
-    "data": "3 GB",
-    "validity": "15",
-    "price_usd": "$7.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "2–5"
   },
@@ -144364,6 +144314,16 @@
     "data": "3 GB",
     "validity": "15",
     "price_usd": "$5.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
+    "country": "Montserrat",
+    "data": "3 GB",
+    "validity": "15",
+    "price_usd": "$16.99",
     "provider": "Global YO",
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
@@ -144420,16 +144380,6 @@
     "dataRange": "2–5"
   },
   {
-    "country": "Montserrat",
-    "data": "3 GB",
-    "validity": "15",
-    "price_usd": "$16.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
     "country": "Nepál",
     "data": "100 GB",
     "validity": "60",
@@ -144470,6 +144420,16 @@
     "dataRange": "2–5"
   },
   {
+    "country": "Maďarsko",
+    "data": "3 GB",
+    "validity": "15",
+    "price_usd": "$7.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
     "country": "Austrálie",
     "data": "3 GB",
     "validity": "15",
@@ -144490,16 +144450,6 @@
     "dataRange": "2–5"
   },
   {
-    "country": "Kambodža",
-    "data": "3 GB",
-    "validity": "15",
-    "price_usd": "$9.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
     "country": "Kuba",
     "data": "3 GB",
     "validity": "15",
@@ -144510,30 +144460,10 @@
     "dataRange": "2–5"
   },
   {
-    "country": "Etiopie",
-    "data": "1 GB",
-    "validity": "3",
-    "price_usd": "$25.89",
-    "provider": "Global YO",
-    "validityRange": "1–7",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "≤1"
-  },
-  {
-    "country": "Maďarsko",
+    "country": "Kambodža",
     "data": "3 GB",
     "validity": "15",
-    "price_usd": "$7.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
-    "country": "Nepál",
-    "data": "3 GB",
-    "validity": "30",
-    "price_usd": "$118.99",
+    "price_usd": "$9.99",
     "provider": "Global YO",
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
@@ -144550,24 +144480,24 @@
     "dataRange": "2–5"
   },
   {
-    "country": "Srí Lanka",
-    "data": "5 GB",
-    "validity": "15",
-    "price_usd": "$8.99",
+    "country": "Etiopie",
+    "data": "1 GB",
+    "validity": "3",
+    "price_usd": "$25.89",
+    "provider": "Global YO",
+    "validityRange": "1–7",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "≤1"
+  },
+  {
+    "country": "Nepál",
+    "data": "3 GB",
+    "validity": "30",
+    "price_usd": "$118.99",
     "provider": "Global YO",
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "2–5"
-  },
-  {
-    "country": "Srí Lanka",
-    "data": "10 GB",
-    "validity": "30",
-    "price_usd": "$11.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "6–10"
   },
   {
     "country": "Eswatini",
@@ -144590,12 +144520,42 @@
     "dataRange": "2–5"
   },
   {
+    "country": "Srí Lanka",
+    "data": "10 GB",
+    "validity": "30",
+    "price_usd": "$11.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "6–10"
+  },
+  {
+    "country": "Srí Lanka",
+    "data": "5 GB",
+    "validity": "15",
+    "price_usd": "$8.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
     "country": "Afrika",
     "data": "3 GB",
     "validity": "7",
     "price_usd": "$59.99",
     "provider": "Global YO",
     "validityRange": "1–7",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
+    "country": "Chorvatsko",
+    "data": "3 GB",
+    "validity": "15",
+    "price_usd": "$7.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "2–5"
   },
@@ -144640,30 +144600,10 @@
     "dataRange": "6–10"
   },
   {
-    "country": "Chorvatsko",
-    "data": "3 GB",
-    "validity": "15",
-    "price_usd": "$7.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
     "country": "Dominika",
     "data": "3 GB",
     "validity": "30",
     "price_usd": "$115.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
-    "country": "Mauricius",
-    "data": "3 GB",
-    "validity": "15",
-    "price_usd": "$13.99",
     "provider": "Global YO",
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
@@ -144770,24 +144710,14 @@
     "dataRange": "50+"
   },
   {
-    "country": "Srí Lanka",
-    "data": "20 GB",
-    "validity": "30",
-    "price_usd": "$17.99",
+    "country": "Asie",
+    "data": "3 GB",
+    "validity": "3",
+    "price_usd": "$16.19",
     "provider": "Global YO",
-    "validityRange": "15–30",
+    "validityRange": "1–7",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "11–20"
-  },
-  {
-    "country": "Srí Lanka",
-    "data": "50 GB",
-    "validity": "45",
-    "price_usd": "$28.99",
-    "provider": "Global YO",
-    "validityRange": "31–90",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "21–50"
+    "dataRange": "2–5"
   },
   {
     "country": "Spojené arabské emiráty",
@@ -144800,14 +144730,14 @@
     "dataRange": "2–5"
   },
   {
-    "country": "Asie",
-    "data": "3 GB",
-    "validity": "3",
-    "price_usd": "$16.19",
+    "country": "Bangladéš",
+    "data": "50 GB",
+    "validity": "45",
+    "price_usd": "$38.99",
     "provider": "Global YO",
-    "validityRange": "1–7",
+    "validityRange": "31–90",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
+    "dataRange": "21–50"
   },
   {
     "country": "Andorra",
@@ -144820,6 +144750,16 @@
     "dataRange": "2–5"
   },
   {
+    "country": "Srí Lanka",
+    "data": "50 GB",
+    "validity": "45",
+    "price_usd": "$28.99",
+    "provider": "Global YO",
+    "validityRange": "31–90",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "21–50"
+  },
+  {
     "country": "Antigua a Barbuda",
     "data": "100 GB",
     "validity": "60",
@@ -144830,14 +144770,14 @@
     "dataRange": "50+"
   },
   {
-    "country": "Bangladéš",
-    "data": "50 GB",
-    "validity": "45",
-    "price_usd": "$38.99",
+    "country": "Maroko",
+    "data": "3 GB",
+    "validity": "30",
+    "price_usd": "$75.99",
     "provider": "Global YO",
-    "validityRange": "31–90",
+    "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "21–50"
+    "dataRange": "2–5"
   },
   {
     "country": "Brazílie",
@@ -144870,16 +144810,6 @@
     "dataRange": "6–10"
   },
   {
-    "country": "Maroko",
-    "data": "3 GB",
-    "validity": "30",
-    "price_usd": "$75.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
     "country": "Curaçao",
     "data": "3 GB",
     "validity": "15",
@@ -144910,14 +144840,14 @@
     "dataRange": "2–5"
   },
   {
-    "country": "Srí Lanka",
-    "data": "100 GB",
-    "validity": "60",
-    "price_usd": "$42.99",
+    "country": "Ázerbájdžán",
+    "data": "3 GB",
+    "validity": "15",
+    "price_usd": "$11.99",
     "provider": "Global YO",
-    "validityRange": "31–90",
+    "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "50+"
+    "dataRange": "2–5"
   },
   {
     "country": "Eswatini",
@@ -144930,10 +144860,10 @@
     "dataRange": "2–5"
   },
   {
-    "country": "Ázerbájdžán",
+    "country": "Nový Zéland",
     "data": "3 GB",
-    "validity": "15",
-    "price_usd": "$11.99",
+    "validity": "30",
+    "price_usd": "$39.99",
     "provider": "Global YO",
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
@@ -144958,16 +144888,6 @@
     "validityRange": "31–90",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "50+"
-  },
-  {
-    "country": "Britské Panenské ostrovy",
-    "data": "20 GB",
-    "validity": "30",
-    "price_usd": "$48.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "11–20"
   },
   {
     "country": "Salvador",
@@ -145004,16 +144924,6 @@
     "data": "5 GB",
     "validity": "15",
     "price_usd": "$23.79",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
-    "country": "Nový Zéland",
-    "data": "3 GB",
-    "validity": "30",
-    "price_usd": "$39.99",
     "provider": "Global YO",
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
@@ -145090,6 +145000,26 @@
     "dataRange": "50+"
   },
   {
+    "country": "Estonsko",
+    "data": "3 GB",
+    "validity": "15",
+    "price_usd": "$7.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
+    "country": "Nikaragua",
+    "data": "3 GB",
+    "validity": "15",
+    "price_usd": "$11.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
     "country": "Kongo – Kinshasa",
     "data": "5 GB",
     "validity": "15",
@@ -145110,16 +145040,6 @@
     "dataRange": "21–50"
   },
   {
-    "country": "Estonsko",
-    "data": "3 GB",
-    "validity": "15",
-    "price_usd": "$7.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
     "country": "Gruzie",
     "data": "3 GB",
     "validity": "15",
@@ -145136,16 +145056,6 @@
     "price_usd": "$14.39",
     "provider": "Global YO",
     "validityRange": "1–7",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
-    "country": "Nikaragua",
-    "data": "3 GB",
-    "validity": "15",
-    "price_usd": "$11.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "2–5"
   },
@@ -145420,16 +145330,6 @@
     "dataRange": "≤1"
   },
   {
-    "country": "Brazílie",
-    "data": "3 GB",
-    "validity": "15",
-    "price_usd": "$10.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
     "country": "Kanada",
     "data": "50 GB",
     "validity": "45",
@@ -145438,26 +145338,6 @@
     "validityRange": "31–90",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "21–50"
-  },
-  {
-    "country": "Kajmanské ostrovy",
-    "data": "3 GB",
-    "validity": "15",
-    "price_usd": "$16.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
-    "country": "Chile",
-    "data": "3 GB",
-    "validity": "15",
-    "price_usd": "$48.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
   },
   {
     "country": "Uganda",
@@ -145470,10 +145350,40 @@
     "dataRange": "≤1"
   },
   {
+    "country": "Peru",
+    "data": "3 GB",
+    "validity": "15",
+    "price_usd": "$11.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
     "country": "Paraguay",
     "data": "3 GB",
     "validity": "15",
     "price_usd": "$11.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
+    "country": "Brazílie",
+    "data": "3 GB",
+    "validity": "15",
+    "price_usd": "$10.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
+    "country": "Chile",
+    "data": "3 GB",
+    "validity": "15",
+    "price_usd": "$48.99",
     "provider": "Global YO",
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
@@ -145496,16 +145406,6 @@
     "price_usd": "$28.99",
     "provider": "Global YO",
     "validityRange": "1–7",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
-    "country": "Peru",
-    "data": "3 GB",
-    "validity": "15",
-    "price_usd": "$11.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "2–5"
   },
@@ -145586,16 +145486,6 @@
     "price_usd": "$7.49",
     "provider": "Global YO",
     "validityRange": "1–7",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
-    "country": "Norsko",
-    "data": "3 GB",
-    "validity": "15",
-    "price_usd": "$7.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "2–5"
   },
@@ -145720,6 +145610,16 @@
     "dataRange": "2–5"
   },
   {
+    "country": "Island",
+    "data": "3 GB",
+    "validity": "15",
+    "price_usd": "$7.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
     "country": "Belize",
     "data": "3 GB",
     "validity": "15",
@@ -145750,16 +145650,6 @@
     "dataRange": "2–5"
   },
   {
-    "country": "Island",
-    "data": "3 GB",
-    "validity": "15",
-    "price_usd": "$7.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
     "country": "Paraguay",
     "data": "3 GB",
     "validity": "3",
@@ -145771,9 +145661,19 @@
   },
   {
     "country": "Svatý Vincenc a Grenadiny",
+    "data": "20 GB",
+    "validity": "30",
+    "price_usd": "$48.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "11–20"
+  },
+  {
+    "country": "Chile",
     "data": "3 GB",
     "validity": "3",
-    "price_usd": "$29.99",
+    "price_usd": "$16.99",
     "provider": "Global YO",
     "validityRange": "1–7",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
@@ -145788,16 +145688,6 @@
     "validityRange": "1–7",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "≤1"
-  },
-  {
-    "country": "Chile",
-    "data": "3 GB",
-    "validity": "3",
-    "price_usd": "$16.99",
-    "provider": "Global YO",
-    "validityRange": "1–7",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
   },
   {
     "country": "Ekvádor",
@@ -145820,16 +145710,6 @@
     "dataRange": "6–10"
   },
   {
-    "country": "Svatý Vincenc a Grenadiny",
-    "data": "20 GB",
-    "validity": "30",
-    "price_usd": "$48.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "11–20"
-  },
-  {
     "country": "Antigua a Barbuda",
     "data": "3 GB",
     "validity": "30",
@@ -145850,20 +145730,50 @@
     "dataRange": "2–5"
   },
   {
-    "country": "Tchaj-wan",
-    "data": "3 GB",
+    "country": "Srí Lanka",
+    "data": "20 GB",
+    "validity": "30",
+    "price_usd": "$17.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "11–20"
+  },
+  {
+    "country": "Francouzská Polynésie",
+    "data": "5 GB",
     "validity": "15",
-    "price_usd": "$28.99",
+    "price_usd": "$69.99",
     "provider": "Global YO",
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "2–5"
   },
   {
-    "country": "Bulharsko",
+    "country": "Kambodža",
     "data": "3 GB",
     "validity": "15",
-    "price_usd": "$6.99",
+    "price_usd": "$54.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
+    "country": "Arménie",
+    "data": "3 GB",
+    "validity": "15",
+    "price_usd": "$41.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
+    "country": "Tchaj-wan",
+    "data": "3 GB",
+    "validity": "15",
+    "price_usd": "$28.99",
     "provider": "Global YO",
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
@@ -145890,16 +145800,6 @@
     "dataRange": "2–5"
   },
   {
-    "country": "Ekvádor",
-    "data": "3 GB",
-    "validity": "7",
-    "price_usd": "$37.99",
-    "provider": "Global YO",
-    "validityRange": "1–7",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
     "country": "Finsko",
     "data": "20 GB",
     "validity": "30",
@@ -145908,16 +145808,6 @@
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "11–20"
-  },
-  {
-    "country": "Panama",
-    "data": "3 GB",
-    "validity": "15",
-    "price_usd": "$9.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
   },
   {
     "country": "Polsko",
@@ -145970,20 +145860,10 @@
     "dataRange": "11–20"
   },
   {
-    "country": "Jižní Korea",
+    "country": "Ekvádor",
     "data": "3 GB",
-    "validity": "3",
-    "price_usd": "$9.99",
-    "provider": "Global YO",
-    "validityRange": "1–7",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
-    "country": "Vietnam",
-    "data": "3 GB",
-    "validity": "30",
-    "price_usd": "$52.99",
+    "validity": "15",
+    "price_usd": "$61.99",
     "provider": "Global YO",
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
@@ -146000,12 +145880,12 @@
     "dataRange": "21–50"
   },
   {
-    "country": "Ekvádor",
+    "country": "Jižní Korea",
     "data": "3 GB",
-    "validity": "15",
-    "price_usd": "$61.99",
+    "validity": "3",
+    "price_usd": "$9.99",
     "provider": "Global YO",
-    "validityRange": "15–30",
+    "validityRange": "1–7",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "2–5"
   },
@@ -146018,16 +145898,6 @@
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "6–10"
-  },
-  {
-    "country": "Řecko",
-    "data": "3 GB",
-    "validity": "15",
-    "price_usd": "$7.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
   },
   {
     "country": "Grónsko",
@@ -146060,12 +145930,42 @@
     "dataRange": "2–5"
   },
   {
+    "country": "Řecko",
+    "data": "3 GB",
+    "validity": "15",
+    "price_usd": "$7.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
     "country": "Evropa",
     "data": "3 GB",
     "validity": "15",
     "price_usd": "$28.04",
     "provider": "Global YO",
     "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
+    "country": "Bosna a Hercegovina",
+    "data": "3 GB",
+    "validity": "7",
+    "price_usd": "$20.99",
+    "provider": "Global YO",
+    "validityRange": "1–7",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
+    "country": "Peru",
+    "data": "3 GB",
+    "validity": "3",
+    "price_usd": "$17.99",
+    "provider": "Global YO",
+    "validityRange": "1–7",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "2–5"
   },
@@ -146090,6 +145990,16 @@
     "dataRange": "11–20"
   },
   {
+    "country": "Paraguay",
+    "data": "20 GB",
+    "validity": "30",
+    "price_usd": "$32.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "11–20"
+  },
+  {
     "country": "Barbados",
     "data": "100 GB",
     "validity": "60",
@@ -146098,16 +146008,6 @@
     "validityRange": "31–90",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "50+"
-  },
-  {
-    "country": "Brunej",
-    "data": "3 GB",
-    "validity": "3",
-    "price_usd": "$20.99",
-    "provider": "Global YO",
-    "validityRange": "1–7",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
   },
   {
     "country": "Čad",
@@ -146161,16 +146061,6 @@
   },
   {
     "country": "Paraguay",
-    "data": "20 GB",
-    "validity": "30",
-    "price_usd": "$32.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "11–20"
-  },
-  {
-    "country": "Paraguay",
     "data": "50 GB",
     "validity": "45",
     "price_usd": "$52.99",
@@ -146188,16 +146078,6 @@
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "11–20"
-  },
-  {
-    "country": "Peru",
-    "data": "3 GB",
-    "validity": "3",
-    "price_usd": "$17.99",
-    "provider": "Global YO",
-    "validityRange": "1–7",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
   },
   {
     "country": "Filipíny",
@@ -146258,6 +146138,26 @@
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "6–10"
+  },
+  {
+    "country": "Thajsko",
+    "data": "3 GB",
+    "validity": "15",
+    "price_usd": "$4.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
+    "country": "Albánie",
+    "data": "3 GB",
+    "validity": "30",
+    "price_usd": "$52.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
   },
   {
     "country": "Grenada",
@@ -146340,16 +146240,6 @@
     "dataRange": "≤1"
   },
   {
-    "country": "Argentina",
-    "data": "3 GB",
-    "validity": "15",
-    "price_usd": "$9.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
     "country": "Aruba",
     "data": "3 GB",
     "validity": "3",
@@ -146390,6 +146280,26 @@
     "dataRange": "6–10"
   },
   {
+    "country": "Argentina",
+    "data": "3 GB",
+    "validity": "15",
+    "price_usd": "$9.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
+    "country": "Kanada",
+    "data": "3 GB",
+    "validity": "15",
+    "price_usd": "$39.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
     "country": "Kuba",
     "data": "1 GB",
     "validity": "3",
@@ -146398,16 +146308,6 @@
     "validityRange": "1–7",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "≤1"
-  },
-  {
-    "country": "Dominika",
-    "data": "20 GB",
-    "validity": "30",
-    "price_usd": "$48.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "11–20"
   },
   {
     "country": "Ekvádor",
@@ -146470,16 +146370,6 @@
     "dataRange": "≤1"
   },
   {
-    "country": "Celý svět",
-    "data": "3 GB",
-    "validity": "30",
-    "price_usd": "$85.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
     "country": "Singapur",
     "data": "3 GB",
     "validity": "7",
@@ -146498,16 +146388,6 @@
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "6–10"
-  },
-  {
-    "country": "Kamerun",
-    "data": "3 GB",
-    "validity": "15",
-    "price_usd": "$16.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
   },
   {
     "country": "Thajsko",
@@ -146570,6 +146450,16 @@
     "dataRange": "2–5"
   },
   {
+    "country": "Srí Lanka",
+    "data": "3 GB",
+    "validity": "30",
+    "price_usd": "$39.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
     "country": "Portugalsko",
     "data": "1 GB",
     "validity": "3",
@@ -146580,9 +146470,29 @@
     "dataRange": "≤1"
   },
   {
+    "country": "Thajsko",
+    "data": "3 GB",
+    "validity": "30",
+    "price_usd": "$32.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
     "country": "Svatý Vincenc a Grenadiny",
     "data": "3 GB",
     "validity": "15",
+    "price_usd": "$85.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
+    "country": "Celý svět",
+    "data": "3 GB",
+    "validity": "30",
     "price_usd": "$85.99",
     "provider": "Global YO",
     "validityRange": "15–30",
@@ -146604,6 +146514,16 @@
     "data": "3 GB",
     "validity": "3",
     "price_usd": "$8.99",
+    "provider": "Global YO",
+    "validityRange": "1–7",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
+    "country": "Svatý Vincenc a Grenadiny",
+    "data": "3 GB",
+    "validity": "3",
+    "price_usd": "$29.99",
     "provider": "Global YO",
     "validityRange": "1–7",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
@@ -146640,16 +146560,6 @@
     "dataRange": "6–10"
   },
   {
-    "country": "Macao – ZAO Číny",
-    "data": "50 GB",
-    "validity": "45",
-    "price_usd": "$33.99",
-    "provider": "Global YO",
-    "validityRange": "31–90",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "21–50"
-  },
-  {
     "country": "Nikaragua",
     "data": "3 GB",
     "validity": "3",
@@ -146680,20 +146590,10 @@
     "dataRange": "50+"
   },
   {
-    "country": "Kanada",
+    "country": "Černá Hora",
     "data": "3 GB",
     "validity": "15",
-    "price_usd": "$39.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
-    "country": "Egypt",
-    "data": "3 GB",
-    "validity": "15",
-    "price_usd": "$43.34",
+    "price_usd": "$6.99",
     "provider": "Global YO",
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
@@ -146710,10 +146610,10 @@
     "dataRange": "2–5"
   },
   {
-    "country": "Černá Hora",
+    "country": "Egypt",
     "data": "3 GB",
     "validity": "15",
-    "price_usd": "$6.99",
+    "price_usd": "$43.34",
     "provider": "Global YO",
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
@@ -146780,16 +146680,6 @@
     "dataRange": "21–50"
   },
   {
-    "country": "Turecko",
-    "data": "3 GB",
-    "validity": "15",
-    "price_usd": "$6.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
     "country": "Zambie",
     "data": "100 GB",
     "validity": "60",
@@ -146840,6 +146730,16 @@
     "dataRange": "2–5"
   },
   {
+    "country": "Turecko",
+    "data": "3 GB",
+    "validity": "15",
+    "price_usd": "$6.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
     "country": "Evropa",
     "data": "1 GB",
     "validity": "3",
@@ -146848,16 +146748,6 @@
     "validityRange": "1–7",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "≤1"
-  },
-  {
-    "country": "Saúdská Arábie",
-    "data": "3 GB",
-    "validity": "7",
-    "price_usd": "$22.99",
-    "provider": "Global YO",
-    "validityRange": "1–7",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
   },
   {
     "country": "Súdán",
@@ -146878,26 +146768,6 @@
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "6–10"
-  },
-  {
-    "country": "Tádžikistán",
-    "data": "3 GB",
-    "validity": "15",
-    "price_usd": "$6.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
-    "country": "Spojené arabské emiráty",
-    "data": "3 GB",
-    "validity": "3",
-    "price_usd": "$16.99",
-    "provider": "Global YO",
-    "validityRange": "1–7",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
   },
   {
     "country": "Antigua a Barbuda",
@@ -146950,6 +146820,26 @@
     "dataRange": "2–5"
   },
   {
+    "country": "Tádžikistán",
+    "data": "3 GB",
+    "validity": "15",
+    "price_usd": "$6.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
+    "country": "Kanada",
+    "data": "3 GB",
+    "validity": "30",
+    "price_usd": "$74.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
     "country": "Kanada",
     "data": "3 GB",
     "validity": "3",
@@ -146960,10 +146850,10 @@
     "dataRange": "2–5"
   },
   {
-    "country": "Kanada",
+    "country": "Maledivy",
     "data": "3 GB",
-    "validity": "30",
-    "price_usd": "$74.99",
+    "validity": "15",
+    "price_usd": "$27.99",
     "provider": "Global YO",
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
@@ -147038,6 +146928,26 @@
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "11–20"
+  },
+  {
+    "country": "Saúdská Arábie",
+    "data": "3 GB",
+    "validity": "7",
+    "price_usd": "$22.99",
+    "provider": "Global YO",
+    "validityRange": "1–7",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
+    "country": "Spojené arabské emiráty",
+    "data": "3 GB",
+    "validity": "3",
+    "price_usd": "$16.99",
+    "provider": "Global YO",
+    "validityRange": "1–7",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
   },
   {
     "country": "Severní Amerika",
@@ -147120,26 +147030,6 @@
     "dataRange": "11–20"
   },
   {
-    "country": "Grónsko",
-    "data": "3 GB",
-    "validity": "15",
-    "price_usd": "$20.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
-    "country": "Mexiko",
-    "data": "3 GB",
-    "validity": "7",
-    "price_usd": "$26.99",
-    "provider": "Global YO",
-    "validityRange": "1–7",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
     "country": "Slovensko",
     "data": "100 GB",
     "validity": "60",
@@ -147148,16 +147038,6 @@
     "validityRange": "31–90",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "50+"
-  },
-  {
-    "country": "Niger",
-    "data": "3 GB",
-    "validity": "15",
-    "price_usd": "$16.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
   },
   {
     "country": "Panama",
@@ -147210,22 +147090,52 @@
     "dataRange": "2–5"
   },
   {
-    "country": "San Marino",
-    "data": "3 GB",
+    "country": "Uganda",
+    "data": "10 GB",
     "validity": "30",
-    "price_usd": "$47.69",
+    "price_usd": "$39.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "6–10"
+  },
+  {
+    "country": "Srí Lanka",
+    "data": "3 GB",
+    "validity": "7",
+    "price_usd": "$16.99",
+    "provider": "Global YO",
+    "validityRange": "1–7",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
+    "country": "Jersey",
+    "data": "3 GB",
+    "validity": "15",
+    "price_usd": "$7.99",
     "provider": "Global YO",
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "2–5"
   },
   {
-    "country": "Afrika",
+    "country": "Grónsko",
     "data": "3 GB",
-    "validity": "3",
-    "price_usd": "$32.99",
+    "validity": "15",
+    "price_usd": "$20.99",
     "provider": "Global YO",
-    "validityRange": "1–7",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
+    "country": "San Marino",
+    "data": "3 GB",
+    "validity": "30",
+    "price_usd": "$47.69",
+    "provider": "Global YO",
+    "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "2–5"
   },
@@ -147238,16 +147148,6 @@
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "11–20"
-  },
-  {
-    "country": "Alžírsko",
-    "data": "3 GB",
-    "validity": "7",
-    "price_usd": "$17.99",
-    "provider": "Global YO",
-    "validityRange": "1–7",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
   },
   {
     "country": "Arménie",
@@ -147290,14 +147190,34 @@
     "dataRange": "2–5"
   },
   {
-    "country": "Spojené státy",
-    "data": "50 GB",
-    "validity": "45",
-    "price_usd": "$49.99",
+    "country": "Mauricius",
+    "data": "3 GB",
+    "validity": "15",
+    "price_usd": "$13.99",
     "provider": "Global YO",
-    "validityRange": "31–90",
+    "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "21–50"
+    "dataRange": "2–5"
+  },
+  {
+    "country": "Nový Zéland",
+    "data": "3 GB",
+    "validity": "7",
+    "price_usd": "$16.99",
+    "provider": "Global YO",
+    "validityRange": "1–7",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
+    "country": "Thajsko",
+    "data": "3 GB",
+    "validity": "3",
+    "price_usd": "$7.99",
+    "provider": "Global YO",
+    "validityRange": "1–7",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
   },
   {
     "country": "Belgie",
@@ -147308,6 +147228,16 @@
     "validityRange": "31–90",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "21–50"
+  },
+  {
+    "country": "Kajmanské ostrovy",
+    "data": "3 GB",
+    "validity": "15",
+    "price_usd": "$16.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
   },
   {
     "country": "Estonsko",
@@ -147350,20 +147280,30 @@
     "dataRange": "2–5"
   },
   {
-    "country": "Saúdská Arábie",
-    "data": "3 GB",
-    "validity": "30",
-    "price_usd": "$56.99",
+    "country": "Spojené státy",
+    "data": "50 GB",
+    "validity": "45",
+    "price_usd": "$49.99",
     "provider": "Global YO",
-    "validityRange": "15–30",
+    "validityRange": "31–90",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "21–50"
+  },
+  {
+    "country": "Alžírsko",
+    "data": "3 GB",
+    "validity": "7",
+    "price_usd": "$17.99",
+    "provider": "Global YO",
+    "validityRange": "1–7",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "2–5"
   },
   {
-    "country": "Senegal",
+    "country": "Saúdská Arábie",
     "data": "3 GB",
-    "validity": "15",
-    "price_usd": "$61.99",
+    "validity": "30",
+    "price_usd": "$56.99",
     "provider": "Global YO",
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
@@ -147420,16 +147360,6 @@
     "dataRange": "2–5"
   },
   {
-    "country": "Thajsko",
-    "data": "3 GB",
-    "validity": "15",
-    "price_usd": "$21.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
     "country": "Guatemala",
     "data": "20 GB",
     "validity": "30",
@@ -147460,10 +147390,10 @@
     "dataRange": "2–5"
   },
   {
-    "country": "Indie",
+    "country": "Thajsko",
     "data": "3 GB",
     "validity": "15",
-    "price_usd": "$9.99",
+    "price_usd": "$21.99",
     "provider": "Global YO",
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
@@ -147478,6 +147408,26 @@
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "11–20"
+  },
+  {
+    "country": "Afrika",
+    "data": "3 GB",
+    "validity": "3",
+    "price_usd": "$32.99",
+    "provider": "Global YO",
+    "validityRange": "1–7",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
+    "country": "Mexiko",
+    "data": "3 GB",
+    "validity": "7",
+    "price_usd": "$26.99",
+    "provider": "Global YO",
+    "validityRange": "1–7",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
   },
   {
     "country": "Malawi",
@@ -147530,16 +147480,6 @@
     "dataRange": "2–5"
   },
   {
-    "country": "Irák",
-    "data": "3 GB",
-    "validity": "15",
-    "price_usd": "$12.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
     "country": "Keňa",
     "data": "5 GB",
     "validity": "15",
@@ -147560,20 +147500,30 @@
     "dataRange": "≤1"
   },
   {
-    "country": "Nigérie",
+    "country": "Uzbekistán",
+    "data": "10 GB",
+    "validity": "30",
+    "price_usd": "$13.29",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "6–10"
+  },
+  {
+    "country": "Jihoafrická republika",
     "data": "3 GB",
     "validity": "15",
-    "price_usd": "$14.99",
+    "price_usd": "$10.99",
     "provider": "Global YO",
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "2–5"
   },
   {
-    "country": "Singapur",
+    "country": "Kamerun",
     "data": "3 GB",
     "validity": "15",
-    "price_usd": "$5.99",
+    "price_usd": "$16.99",
     "provider": "Global YO",
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
@@ -147590,20 +147540,10 @@
     "dataRange": "2–5"
   },
   {
-    "country": "Uzbekistán",
-    "data": "10 GB",
-    "validity": "30",
-    "price_usd": "$13.29",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "6–10"
-  },
-  {
-    "country": "Jihoafrická republika",
+    "country": "Singapur",
     "data": "3 GB",
     "validity": "15",
-    "price_usd": "$10.99",
+    "price_usd": "$5.99",
     "provider": "Global YO",
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
@@ -147670,6 +147610,16 @@
     "dataRange": "2–5"
   },
   {
+    "country": "Britské Panenské ostrovy",
+    "data": "20 GB",
+    "validity": "30",
+    "price_usd": "$48.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "11–20"
+  },
+  {
     "country": "Botswana",
     "data": "1 GB",
     "validity": "3",
@@ -147678,6 +147628,26 @@
     "validityRange": "1–7",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "≤1"
+  },
+  {
+    "country": "Niger",
+    "data": "3 GB",
+    "validity": "15",
+    "price_usd": "$16.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
+    "country": "Panama",
+    "data": "3 GB",
+    "validity": "15",
+    "price_usd": "$9.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
   },
   {
     "country": "Estonsko",
@@ -147740,16 +147710,6 @@
     "dataRange": "2–5"
   },
   {
-    "country": "Arménie",
-    "data": "3 GB",
-    "validity": "15",
-    "price_usd": "$11.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
     "country": "Švédsko",
     "data": "5 GB",
     "validity": "15",
@@ -147780,16 +147740,6 @@
     "dataRange": "6–10"
   },
   {
-    "country": "Ázerbájdžán",
-    "data": "3 GB",
-    "validity": "3",
-    "price_usd": "$14.99",
-    "provider": "Global YO",
-    "validityRange": "1–7",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
     "country": "Belize",
     "data": "20 GB",
     "validity": "30",
@@ -147804,6 +147754,36 @@
     "data": "3 GB",
     "validity": "15",
     "price_usd": "$24.64",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
+    "country": "Srbsko",
+    "data": "3 GB",
+    "validity": "15",
+    "price_usd": "$32.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
+    "country": "Ázerbájdžán",
+    "data": "3 GB",
+    "validity": "3",
+    "price_usd": "$14.99",
+    "provider": "Global YO",
+    "validityRange": "1–7",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
+    "country": "Arménie",
+    "data": "3 GB",
+    "validity": "15",
+    "price_usd": "$11.99",
     "provider": "Global YO",
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
@@ -147970,16 +147950,6 @@
     "dataRange": "21–50"
   },
   {
-    "country": "Asie",
-    "data": "3 GB",
-    "validity": "30",
-    "price_usd": "$75.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
     "country": "Slovensko",
     "data": "1 GB",
     "validity": "3",
@@ -148060,6 +148030,26 @@
     "dataRange": "2–5"
   },
   {
+    "country": "Asie",
+    "data": "3 GB",
+    "validity": "30",
+    "price_usd": "$75.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
+    "country": "Indie",
+    "data": "3 GB",
+    "validity": "15",
+    "price_usd": "$9.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
     "country": "Chorvatsko",
     "data": "1 GB",
     "validity": "3",
@@ -148130,30 +148120,20 @@
     "dataRange": "≤1"
   },
   {
-    "country": "Severní Amerika",
-    "data": "20 GB",
-    "validity": "30",
-    "price_usd": "$36.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "11–20"
-  },
-  {
-    "country": "Srbsko",
+    "country": "Norsko",
     "data": "3 GB",
     "validity": "15",
-    "price_usd": "$32.99",
+    "price_usd": "$7.99",
     "provider": "Global YO",
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "2–5"
   },
   {
-    "country": "Belize",
+    "country": "Irák",
     "data": "3 GB",
     "validity": "15",
-    "price_usd": "$23.99",
+    "price_usd": "$12.99",
     "provider": "Global YO",
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
@@ -148210,20 +148190,10 @@
     "dataRange": "50+"
   },
   {
-    "country": "Irsko",
+    "country": "Belize",
     "data": "3 GB",
     "validity": "15",
-    "price_usd": "$7.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
-    "country": "Kazachstán",
-    "data": "3 GB",
-    "validity": "15",
-    "price_usd": "$7.99",
+    "price_usd": "$23.99",
     "provider": "Global YO",
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
@@ -148240,10 +148210,20 @@
     "dataRange": "2–5"
   },
   {
-    "country": "Nový Zéland",
+    "country": "Severní Amerika",
+    "data": "20 GB",
+    "validity": "30",
+    "price_usd": "$36.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "11–20"
+  },
+  {
+    "country": "Kazachstán",
     "data": "3 GB",
     "validity": "15",
-    "price_usd": "$26.99",
+    "price_usd": "$7.99",
     "provider": "Global YO",
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
@@ -148258,16 +148238,6 @@
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "6–10"
-  },
-  {
-    "country": "Filipíny",
-    "data": "50 GB",
-    "validity": "45",
-    "price_usd": "$31.99",
-    "provider": "Global YO",
-    "validityRange": "31–90",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "21–50"
   },
   {
     "country": "Portoriko",
@@ -148290,40 +148260,60 @@
     "dataRange": "2–5"
   },
   {
+    "country": "Irsko",
+    "data": "3 GB",
+    "validity": "15",
+    "price_usd": "$7.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
+    "country": "Nigérie",
+    "data": "3 GB",
+    "validity": "15",
+    "price_usd": "$14.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
+    "country": "Senegal",
+    "data": "3 GB",
+    "validity": "15",
+    "price_usd": "$61.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
+    "country": "Filipíny",
+    "data": "50 GB",
+    "validity": "45",
+    "price_usd": "$31.99",
+    "provider": "Global YO",
+    "validityRange": "31–90",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "21–50"
+  },
+  {
+    "country": "Nový Zéland",
+    "data": "3 GB",
+    "validity": "15",
+    "price_usd": "$26.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
     "country": "Slovensko",
     "data": "3 GB",
     "validity": "30",
     "price_usd": "$38.69",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
-    "country": "Antigua a Barbuda",
-    "data": "3 GB",
-    "validity": "15",
-    "price_usd": "$16.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
-    "country": "Tchaj-wan",
-    "data": "3 GB",
-    "validity": "30",
-    "price_usd": "$42.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
-    "country": "Venezuela",
-    "data": "3 GB",
-    "validity": "15",
-    "price_usd": "$27.99",
     "provider": "Global YO",
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
@@ -148338,6 +148328,16 @@
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "6–10"
+  },
+  {
+    "country": "Tchaj-wan",
+    "data": "3 GB",
+    "validity": "30",
+    "price_usd": "$42.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
   },
   {
     "country": "Arménie",
@@ -148360,6 +148360,36 @@
     "dataRange": "2–5"
   },
   {
+    "country": "Srí Lanka",
+    "data": "100 GB",
+    "validity": "60",
+    "price_usd": "$42.99",
+    "provider": "Global YO",
+    "validityRange": "31–90",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "50+"
+  },
+  {
+    "country": "Egypt",
+    "data": "3 GB",
+    "validity": "15",
+    "price_usd": "$11.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
+    "country": "Antigua a Barbuda",
+    "data": "3 GB",
+    "validity": "15",
+    "price_usd": "$16.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
     "country": "Bulharsko",
     "data": "3 GB",
     "validity": "30",
@@ -148376,16 +148406,6 @@
     "price_usd": "$14.39",
     "provider": "Global YO",
     "validityRange": "1–7",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
-    "country": "Egypt",
-    "data": "3 GB",
-    "validity": "15",
-    "price_usd": "$11.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "2–5"
   },
@@ -148480,6 +148500,26 @@
     "dataRange": "≤1"
   },
   {
+    "country": "Nizozemsko",
+    "data": "3 GB",
+    "validity": "15",
+    "price_usd": "$7.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
+    "country": "Venezuela",
+    "data": "3 GB",
+    "validity": "15",
+    "price_usd": "$27.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
     "country": "Kanada",
     "data": "20 GB",
     "validity": "30",
@@ -148520,16 +148560,6 @@
     "dataRange": "≤1"
   },
   {
-    "country": "Nizozemsko",
-    "data": "3 GB",
-    "validity": "15",
-    "price_usd": "$7.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
     "country": "Niger",
     "data": "1 GB",
     "validity": "3",
@@ -148560,16 +148590,6 @@
     "dataRange": "6–10"
   },
   {
-    "country": "Singapur",
-    "data": "50 GB",
-    "validity": "45",
-    "price_usd": "$28.99",
-    "provider": "Global YO",
-    "validityRange": "31–90",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "21–50"
-  },
-  {
     "country": "Surinam",
     "data": "5 GB",
     "validity": "15",
@@ -148590,14 +148610,24 @@
     "dataRange": "2–5"
   },
   {
-    "country": "Bangladéš",
+    "country": "Ghana",
     "data": "3 GB",
-    "validity": "15",
-    "price_usd": "$7.99",
+    "validity": "3",
+    "price_usd": "$16.99",
     "provider": "Global YO",
-    "validityRange": "15–30",
+    "validityRange": "1–7",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "2–5"
+  },
+  {
+    "country": "Singapur",
+    "data": "50 GB",
+    "validity": "45",
+    "price_usd": "$28.99",
+    "provider": "Global YO",
+    "validityRange": "31–90",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "21–50"
   },
   {
     "country": "Německo",
@@ -148608,16 +148638,6 @@
     "validityRange": "1–7",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "≤1"
-  },
-  {
-    "country": "Ghana",
-    "data": "3 GB",
-    "validity": "3",
-    "price_usd": "$16.99",
-    "provider": "Global YO",
-    "validityRange": "1–7",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
   },
   {
     "country": "Gibraltar",
@@ -148640,16 +148660,6 @@
     "dataRange": "2–5"
   },
   {
-    "country": "Kazachstán",
-    "data": "3 GB",
-    "validity": "30",
-    "price_usd": "$42.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
     "country": "Maroko",
     "data": "1 GB",
     "validity": "3",
@@ -148658,26 +148668,6 @@
     "validityRange": "1–7",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "≤1"
-  },
-  {
-    "country": "Svatý Kryštof a Nevis",
-    "data": "3 GB",
-    "validity": "15",
-    "price_usd": "$16.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
-    "country": "Svatá Lucie",
-    "data": "3 GB",
-    "validity": "15",
-    "price_usd": "$16.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
   },
   {
     "country": "Svatý Martin (Francie)",
@@ -148690,10 +148680,40 @@
     "dataRange": "≤1"
   },
   {
-    "country": "Slovinsko",
+    "country": "Bangladéš",
     "data": "3 GB",
     "validity": "15",
     "price_usd": "$7.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
+    "country": "Bulharsko",
+    "data": "3 GB",
+    "validity": "15",
+    "price_usd": "$6.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
+    "country": "Brunej",
+    "data": "3 GB",
+    "validity": "3",
+    "price_usd": "$20.99",
+    "provider": "Global YO",
+    "validityRange": "1–7",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
+    "country": "Kazachstán",
+    "data": "3 GB",
+    "validity": "30",
+    "price_usd": "$42.99",
     "provider": "Global YO",
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
@@ -148730,16 +148750,6 @@
     "dataRange": "11–20"
   },
   {
-    "country": "Burkina Faso",
-    "data": "3 GB",
-    "validity": "15",
-    "price_usd": "$16.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
     "country": "Kambodža",
     "data": "5 GB",
     "validity": "15",
@@ -148770,16 +148780,6 @@
     "dataRange": "11–20"
   },
   {
-    "country": "Gruzie",
-    "data": "3 GB",
-    "validity": "15",
-    "price_usd": "$11.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
     "country": "Gibraltar",
     "data": "20 GB",
     "validity": "30",
@@ -148798,6 +148798,16 @@
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "6–10"
+  },
+  {
+    "country": "Slovinsko",
+    "data": "3 GB",
+    "validity": "15",
+    "price_usd": "$7.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
   },
   {
     "country": "Černá Hora",
@@ -148820,10 +148830,30 @@
     "dataRange": "2–5"
   },
   {
-    "country": "Jižní Korea",
+    "country": "Svatá Lucie",
     "data": "3 GB",
     "validity": "15",
-    "price_usd": "$28.99",
+    "price_usd": "$16.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
+    "country": "Ekvádor",
+    "data": "3 GB",
+    "validity": "7",
+    "price_usd": "$37.99",
+    "provider": "Global YO",
+    "validityRange": "1–7",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
+    "country": "Burkina Faso",
+    "data": "3 GB",
+    "validity": "15",
+    "price_usd": "$16.99",
     "provider": "Global YO",
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
@@ -148838,16 +148868,6 @@
     "validityRange": "31–90",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "50+"
-  },
-  {
-    "country": "Súdán",
-    "data": "3 GB",
-    "validity": "15",
-    "price_usd": "$24.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
   },
   {
     "country": "Celý svět",
@@ -148900,16 +148920,6 @@
     "dataRange": "2–5"
   },
   {
-    "country": "Tchaj-wan",
-    "data": "3 GB",
-    "validity": "15",
-    "price_usd": "$7.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
     "country": "Řecko",
     "data": "1 GB",
     "validity": "3",
@@ -148920,16 +148930,6 @@
     "dataRange": "≤1"
   },
   {
-    "country": "Ukrajina",
-    "data": "3 GB",
-    "validity": "30",
-    "price_usd": "$42.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
     "country": "Hongkong – ZAO Číny",
     "data": "20 GB",
     "validity": "30",
@@ -148938,16 +148938,6 @@
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "11–20"
-  },
-  {
-    "country": "Lotyšsko",
-    "data": "3 GB",
-    "validity": "15",
-    "price_usd": "$7.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
   },
   {
     "country": "Nový Zéland",
@@ -148980,14 +148970,24 @@
     "dataRange": "2–5"
   },
   {
-    "country": "Jihoafrická republika",
-    "data": "20 GB",
-    "validity": "30",
-    "price_usd": "$27.89",
+    "country": "Tchaj-wan",
+    "data": "3 GB",
+    "validity": "15",
+    "price_usd": "$7.99",
     "provider": "Global YO",
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "11–20"
+    "dataRange": "2–5"
+  },
+  {
+    "country": "Jižní Korea",
+    "data": "3 GB",
+    "validity": "15",
+    "price_usd": "$28.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
   },
   {
     "country": "Jihoafrická republika",
@@ -149000,12 +149000,62 @@
     "dataRange": "21–50"
   },
   {
+    "country": "Súdán",
+    "data": "3 GB",
+    "validity": "15",
+    "price_usd": "$24.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
+    "country": "Ukrajina",
+    "data": "3 GB",
+    "validity": "30",
+    "price_usd": "$42.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
+    "country": "Jihoafrická republika",
+    "data": "20 GB",
+    "validity": "30",
+    "price_usd": "$27.89",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "11–20"
+  },
+  {
+    "country": "Lotyšsko",
+    "data": "3 GB",
+    "validity": "15",
+    "price_usd": "$7.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
     "country": "Slovensko",
     "data": "3 GB",
     "validity": "3",
     "price_usd": "$7.49",
     "provider": "Global YO",
     "validityRange": "1–7",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
+    "country": "Polsko",
+    "data": "3 GB",
+    "validity": "15",
+    "price_usd": "$4.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "2–5"
   },
@@ -149030,30 +149080,10 @@
     "dataRange": "≤1"
   },
   {
-    "country": "Čína",
-    "data": "50 GB",
-    "validity": "45",
-    "price_usd": "$39.99",
-    "provider": "Global YO",
-    "validityRange": "31–90",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "21–50"
-  },
-  {
     "country": "Francie",
     "data": "3 GB",
     "validity": "15",
     "price_usd": "$26.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
-    "country": "Německo",
-    "data": "3 GB",
-    "validity": "15",
-    "price_usd": "$3.19",
     "provider": "Global YO",
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
@@ -149071,6 +149101,16 @@
   },
   {
     "country": "Guatemala",
+    "data": "10 GB",
+    "validity": "30",
+    "price_usd": "$17.59",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "6–10"
+  },
+  {
+    "country": "Guatemala",
     "data": "3 GB",
     "validity": "15",
     "price_usd": "$10.99",
@@ -149080,14 +149120,24 @@
     "dataRange": "2–5"
   },
   {
-    "country": "Guatemala",
-    "data": "10 GB",
-    "validity": "30",
-    "price_usd": "$17.59",
+    "country": "Německo",
+    "data": "3 GB",
+    "validity": "15",
+    "price_usd": "$3.19",
     "provider": "Global YO",
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "6–10"
+    "dataRange": "2–5"
+  },
+  {
+    "country": "Čína",
+    "data": "50 GB",
+    "validity": "45",
+    "price_usd": "$39.99",
+    "provider": "Global YO",
+    "validityRange": "31–90",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "21–50"
   },
   {
     "country": "Guatemala",
@@ -149130,26 +149180,6 @@
     "dataRange": "50+"
   },
   {
-    "country": "Malajsie",
-    "data": "50 GB",
-    "validity": "45",
-    "price_usd": "$29.99",
-    "provider": "Global YO",
-    "validityRange": "31–90",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "21–50"
-  },
-  {
-    "country": "Polsko",
-    "data": "3 GB",
-    "validity": "15",
-    "price_usd": "$4.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
     "country": "Svatý Martin (Francie)",
     "data": "50 GB",
     "validity": "45",
@@ -149190,30 +149220,10 @@
     "dataRange": "11–20"
   },
   {
-    "country": "Belgie",
-    "data": "3 GB",
-    "validity": "3",
-    "price_usd": "$7.99",
-    "provider": "Global YO",
-    "validityRange": "1–7",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
-    "country": "Bolívie",
+    "country": "Francouzská Guyana",
     "data": "3 GB",
     "validity": "15",
-    "price_usd": "$41.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
-    "country": "Česko",
-    "data": "3 GB",
-    "validity": "15",
-    "price_usd": "$7.99",
+    "price_usd": "$8.99",
     "provider": "Global YO",
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
@@ -149230,10 +149240,50 @@
     "dataRange": "2–5"
   },
   {
-    "country": "Francouzská Guyana",
+    "country": "Hongkong – ZAO Číny",
+    "data": "50 GB",
+    "validity": "45",
+    "price_usd": "$38.99",
+    "provider": "Global YO",
+    "validityRange": "31–90",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "21–50"
+  },
+  {
+    "country": "Mosambik",
     "data": "3 GB",
     "validity": "15",
-    "price_usd": "$8.99",
+    "price_usd": "$16.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
+    "country": "Belgie",
+    "data": "3 GB",
+    "validity": "3",
+    "price_usd": "$7.99",
+    "provider": "Global YO",
+    "validityRange": "1–7",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
+    "country": "Česko",
+    "data": "3 GB",
+    "validity": "15",
+    "price_usd": "$7.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
+    "country": "Bolívie",
+    "data": "3 GB",
+    "validity": "15",
+    "price_usd": "$41.99",
     "provider": "Global YO",
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
@@ -149268,16 +149318,6 @@
     "validityRange": "1–7",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "≤1"
-  },
-  {
-    "country": "Hongkong – ZAO Číny",
-    "data": "50 GB",
-    "validity": "45",
-    "price_usd": "$38.99",
-    "provider": "Global YO",
-    "validityRange": "31–90",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "21–50"
   },
   {
     "country": "Maďarsko",
@@ -149318,16 +149358,6 @@
     "validityRange": "31–90",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "50+"
-  },
-  {
-    "country": "Mosambik",
-    "data": "3 GB",
-    "validity": "15",
-    "price_usd": "$16.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
   },
   {
     "country": "Kypr",
@@ -149390,16 +149420,6 @@
     "dataRange": "21–50"
   },
   {
-    "country": "Surinam",
-    "data": "3 GB",
-    "validity": "15",
-    "price_usd": "$16.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
     "country": "Tádžikistán",
     "data": "20 GB",
     "validity": "30",
@@ -149408,6 +149428,16 @@
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "11–20"
+  },
+  {
+    "country": "Surinam",
+    "data": "3 GB",
+    "validity": "15",
+    "price_usd": "$16.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
   },
   {
     "country": "Celý svět",
@@ -149420,22 +149450,32 @@
     "dataRange": "21–50"
   },
   {
-    "country": "Austrálie",
-    "data": "3 GB",
-    "validity": "15",
-    "price_usd": "$32.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
     "country": "Ázerbájdžán",
     "data": "3 GB",
     "validity": "7",
     "price_usd": "$25.99",
     "provider": "Global YO",
     "validityRange": "1–7",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
+    "country": "Gruzie",
+    "data": "3 GB",
+    "validity": "15",
+    "price_usd": "$11.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
+    "country": "Vietnam",
+    "data": "3 GB",
+    "validity": "30",
+    "price_usd": "$52.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "2–5"
   },
@@ -149470,6 +149510,16 @@
     "dataRange": "21–50"
   },
   {
+    "country": "Svatý Kryštof a Nevis",
+    "data": "3 GB",
+    "validity": "15",
+    "price_usd": "$16.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
     "country": "Grenada",
     "data": "3 GB",
     "validity": "7",
@@ -149498,16 +149548,6 @@
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "11–20"
-  },
-  {
-    "country": "Malawi",
-    "data": "3 GB",
-    "validity": "15",
-    "price_usd": "$19.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
   },
   {
     "country": "Malajsie",
@@ -149578,6 +149618,56 @@
     "validityRange": "1–7",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "2–5"
+  },
+  {
+    "country": "Dominika",
+    "data": "20 GB",
+    "validity": "30",
+    "price_usd": "$48.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "11–20"
+  },
+  {
+    "country": "Macao – ZAO Číny",
+    "data": "50 GB",
+    "validity": "45",
+    "price_usd": "$33.99",
+    "provider": "Global YO",
+    "validityRange": "31–90",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "21–50"
+  },
+  {
+    "country": "Austrálie",
+    "data": "3 GB",
+    "validity": "15",
+    "price_usd": "$32.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
+    "country": "Malawi",
+    "data": "3 GB",
+    "validity": "15",
+    "price_usd": "$19.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
+    "country": "Malajsie",
+    "data": "50 GB",
+    "validity": "45",
+    "price_usd": "$29.99",
+    "provider": "Global YO",
+    "validityRange": "31–90",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "21–50"
   },
   {
     "country": "Chorvatsko",
@@ -149750,16 +149840,6 @@
     "dataRange": "21–50"
   },
   {
-    "country": "Eswatini",
-    "data": "3 GB",
-    "validity": "15",
-    "price_usd": "$41.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
     "country": "Švýcarsko",
     "data": "20 GB",
     "validity": "30",
@@ -149780,14 +149860,14 @@
     "dataRange": "≤1"
   },
   {
-    "country": "Guernsey",
-    "data": "10 GB",
-    "validity": "30",
-    "price_usd": "$20.39",
+    "country": "Eswatini",
+    "data": "3 GB",
+    "validity": "15",
+    "price_usd": "$41.99",
     "provider": "Global YO",
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "6–10"
+    "dataRange": "2–5"
   },
   {
     "country": "Izrael",
@@ -149798,6 +149878,16 @@
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "2–5"
+  },
+  {
+    "country": "Guernsey",
+    "data": "10 GB",
+    "validity": "30",
+    "price_usd": "$20.39",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "6–10"
   },
   {
     "country": "Itálie",
@@ -149880,6 +149970,16 @@
     "dataRange": "2–5"
   },
   {
+    "country": "Japonsko",
+    "data": "3 GB",
+    "validity": "15",
+    "price_usd": "$35.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
     "country": "Česko",
     "data": "100 GB",
     "validity": "60",
@@ -149950,16 +150050,6 @@
     "dataRange": "21–50"
   },
   {
-    "country": "Japonsko",
-    "data": "3 GB",
-    "validity": "15",
-    "price_usd": "$35.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
     "country": "Jersey",
     "data": "50 GB",
     "validity": "45",
@@ -149974,16 +150064,6 @@
     "data": "3 GB",
     "validity": "7",
     "price_usd": "$26.99",
-    "provider": "Global YO",
-    "validityRange": "1–7",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
-    "country": "Súdán",
-    "data": "3 GB",
-    "validity": "7",
-    "price_usd": "$67.99",
     "provider": "Global YO",
     "validityRange": "1–7",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
@@ -150030,6 +150110,16 @@
     "dataRange": "21–50"
   },
   {
+    "country": "Súdán",
+    "data": "3 GB",
+    "validity": "7",
+    "price_usd": "$67.99",
+    "provider": "Global YO",
+    "validityRange": "1–7",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
     "country": "Lesotho",
     "data": "20 GB",
     "validity": "30",
@@ -150046,16 +150136,6 @@
     "price_usd": "$8.49",
     "provider": "Global YO",
     "validityRange": "1–7",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
-    "country": "Zambie",
-    "data": "3 GB",
-    "validity": "15",
-    "price_usd": "$14.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "2–5"
   },
@@ -150100,6 +150180,16 @@
     "dataRange": "≤1"
   },
   {
+    "country": "Zambie",
+    "data": "3 GB",
+    "validity": "15",
+    "price_usd": "$14.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
     "country": "Botswana",
     "data": "20 GB",
     "validity": "30",
@@ -150128,16 +150218,6 @@
     "validityRange": "1–7",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "≤1"
-  },
-  {
-    "country": "Grenada",
-    "data": "3 GB",
-    "validity": "15",
-    "price_usd": "$16.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
   },
   {
     "country": "Súdán",
@@ -150174,6 +150254,16 @@
     "data": "5 GB",
     "validity": "15",
     "price_usd": "$59.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
+    "country": "Grenada",
+    "data": "3 GB",
+    "validity": "15",
+    "price_usd": "$16.99",
     "provider": "Global YO",
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
@@ -150280,16 +150370,6 @@
     "dataRange": "≤1"
   },
   {
-    "country": "Pobřeží slonoviny",
-    "data": "3 GB",
-    "validity": "15",
-    "price_usd": "$19.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
     "country": "Libérie",
     "data": "100 GB",
     "validity": "60",
@@ -150318,6 +150398,16 @@
     "validityRange": "31–90",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "21–50"
+  },
+  {
+    "country": "Pobřeží slonoviny",
+    "data": "3 GB",
+    "validity": "15",
+    "price_usd": "$19.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
   },
   {
     "country": "Burkina Faso",
@@ -150410,26 +150500,6 @@
     "dataRange": "≤1"
   },
   {
-    "country": "Thajsko",
-    "data": "20 GB",
-    "validity": "30",
-    "price_usd": "$14.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "11–20"
-  },
-  {
-    "country": "Anguilla",
-    "data": "3 GB",
-    "validity": "15",
-    "price_usd": "$17.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
     "country": "Burkina Faso",
     "data": "10 GB",
     "validity": "30",
@@ -150444,6 +150514,26 @@
     "data": "3 GB",
     "validity": "30",
     "price_usd": "$38.69",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
+    "country": "Thajsko",
+    "data": "20 GB",
+    "validity": "30",
+    "price_usd": "$14.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "11–20"
+  },
+  {
+    "country": "Anguilla",
+    "data": "3 GB",
+    "validity": "15",
+    "price_usd": "$17.99",
     "provider": "Global YO",
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
@@ -150580,16 +150670,6 @@
     "dataRange": "50+"
   },
   {
-    "country": "Eswatini",
-    "data": "3 GB",
-    "validity": "7",
-    "price_usd": "$113.99",
-    "provider": "Global YO",
-    "validityRange": "1–7",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
     "country": "Chorvatsko",
     "data": "10 GB",
     "validity": "30",
@@ -150720,12 +150800,12 @@
     "dataRange": "50+"
   },
   {
-    "country": "Kanada",
+    "country": "Eswatini",
     "data": "3 GB",
-    "validity": "15",
-    "price_usd": "$8.99",
+    "validity": "7",
+    "price_usd": "$113.99",
     "provider": "Global YO",
-    "validityRange": "15–30",
+    "validityRange": "1–7",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "2–5"
   },
@@ -150790,6 +150870,16 @@
     "dataRange": "11–20"
   },
   {
+    "country": "Kanada",
+    "data": "3 GB",
+    "validity": "15",
+    "price_usd": "$8.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
     "country": "Švédsko",
     "data": "100 GB",
     "validity": "60",
@@ -150800,30 +150890,20 @@
     "dataRange": "50+"
   },
   {
-    "country": "Spojené arabské emiráty",
-    "data": "3 GB",
-    "validity": "15",
-    "price_usd": "$48.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
-    "country": "Spojené království",
+    "country": "Antigua a Barbuda",
     "data": "10 GB",
     "validity": "30",
-    "price_usd": "$17.49",
+    "price_usd": "$28.04",
     "provider": "Global YO",
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "6–10"
   },
   {
-    "country": "Antigua a Barbuda",
+    "country": "Spojené království",
     "data": "10 GB",
     "validity": "30",
-    "price_usd": "$28.04",
+    "price_usd": "$17.49",
     "provider": "Global YO",
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
@@ -150844,6 +150924,16 @@
     "data": "5 GB",
     "validity": "15",
     "price_usd": "$6.49",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
+    "country": "Spojené arabské emiráty",
+    "data": "3 GB",
+    "validity": "15",
+    "price_usd": "$48.99",
     "provider": "Global YO",
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
@@ -150890,16 +150980,6 @@
     "dataRange": "2–5"
   },
   {
-    "country": "Kambodža",
-    "data": "50 GB",
-    "validity": "45",
-    "price_usd": "$48.99",
-    "provider": "Global YO",
-    "validityRange": "31–90",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "21–50"
-  },
-  {
     "country": "Čad",
     "data": "3 GB",
     "validity": "15",
@@ -150908,6 +150988,16 @@
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "2–5"
+  },
+  {
+    "country": "Kambodža",
+    "data": "50 GB",
+    "validity": "45",
+    "price_usd": "$48.99",
+    "provider": "Global YO",
+    "validityRange": "31–90",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "21–50"
   },
   {
     "country": "Gruzie",
@@ -151010,6 +151100,16 @@
     "dataRange": "11–20"
   },
   {
+    "country": "Dominikánská republika",
+    "data": "3 GB",
+    "validity": "15",
+    "price_usd": "$10.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
     "country": "Kamerun",
     "data": "5 GB",
     "validity": "15",
@@ -151028,16 +151128,6 @@
     "validityRange": "31–90",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "50+"
-  },
-  {
-    "country": "Dominikánská republika",
-    "data": "3 GB",
-    "validity": "15",
-    "price_usd": "$10.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
   },
   {
     "country": "Madagaskar",
@@ -151090,36 +151180,6 @@
     "dataRange": "2–5"
   },
   {
-    "country": "Spojené státy",
-    "data": "3 GB",
-    "validity": "30",
-    "price_usd": "$49.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
-    "country": "Spojené státy",
-    "data": "3 GB",
-    "validity": "15",
-    "price_usd": "$7.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
-    "country": "Uzbekistán",
-    "data": "3 GB",
-    "validity": "15",
-    "price_usd": "$9.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
     "country": "Lotyšsko",
     "data": "100 GB",
     "validity": "60",
@@ -151150,10 +151210,30 @@
     "dataRange": "6–10"
   },
   {
-    "country": "Belgie",
+    "country": "Uzbekistán",
     "data": "3 GB",
     "validity": "15",
-    "price_usd": "$6.99",
+    "price_usd": "$9.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
+    "country": "Spojené státy",
+    "data": "3 GB",
+    "validity": "30",
+    "price_usd": "$49.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
+    "country": "Spojené státy",
+    "data": "3 GB",
+    "validity": "15",
+    "price_usd": "$7.99",
     "provider": "Global YO",
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
@@ -151190,16 +151270,6 @@
     "dataRange": "11–20"
   },
   {
-    "country": "Uruguay",
-    "data": "3 GB",
-    "validity": "15",
-    "price_usd": "$10.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
     "country": "Uzbekistán",
     "data": "50 GB",
     "validity": "45",
@@ -151208,6 +151278,26 @@
     "validityRange": "31–90",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "21–50"
+  },
+  {
+    "country": "Belgie",
+    "data": "3 GB",
+    "validity": "15",
+    "price_usd": "$6.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
+    "country": "Uruguay",
+    "data": "3 GB",
+    "validity": "15",
+    "price_usd": "$10.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
   },
   {
     "country": "Uzbekistán",
@@ -151270,22 +151360,22 @@
     "dataRange": "11–20"
   },
   {
-    "country": "Burkina Faso",
-    "data": "5 GB",
-    "validity": "15",
-    "price_usd": "$23.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
     "country": "Spojené království",
     "data": "3 GB",
     "validity": "3",
     "price_usd": "$11.99",
     "provider": "Global YO",
     "validityRange": "1–7",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
+    "country": "Burkina Faso",
+    "data": "5 GB",
+    "validity": "15",
+    "price_usd": "$23.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "2–5"
   },
@@ -151340,16 +151430,6 @@
     "dataRange": "11–20"
   },
   {
-    "country": "Portugalsko",
-    "data": "3 GB",
-    "validity": "15",
-    "price_usd": "$6.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
     "country": "Vietnam",
     "data": "1 GB",
     "validity": "3",
@@ -151358,6 +151438,16 @@
     "validityRange": "1–7",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "≤1"
+  },
+  {
+    "country": "Portugalsko",
+    "data": "3 GB",
+    "validity": "15",
+    "price_usd": "$6.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
   },
   {
     "country": "Zambie",
@@ -151630,30 +151720,10 @@
     "dataRange": "21–50"
   },
   {
-    "country": "Francouzská Polynésie",
-    "data": "5 GB",
-    "validity": "15",
-    "price_usd": "$69.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
     "country": "Gibraltar",
     "data": "3 GB",
     "validity": "15",
     "price_usd": "$35.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
-    "country": "Guernsey",
-    "data": "3 GB",
-    "validity": "15",
-    "price_usd": "$12.99",
     "provider": "Global YO",
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
@@ -151678,6 +151748,16 @@
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "6–10"
+  },
+  {
+    "country": "Guernsey",
+    "data": "3 GB",
+    "validity": "15",
+    "price_usd": "$12.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
   },
   {
     "country": "Madagaskar",
@@ -151760,26 +151840,6 @@
     "dataRange": "2–5"
   },
   {
-    "country": "Saúdská Arábie",
-    "data": "3 GB",
-    "validity": "15",
-    "price_usd": "$37.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
-    "country": "Karibik",
-    "data": "3 GB",
-    "validity": "3",
-    "price_usd": "$26.99",
-    "provider": "Global YO",
-    "validityRange": "1–7",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
     "country": "Srbsko",
     "data": "1 GB",
     "validity": "3",
@@ -151788,16 +151848,6 @@
     "validityRange": "1–7",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "≤1"
-  },
-  {
-    "country": "Srbsko",
-    "data": "3 GB",
-    "validity": "30",
-    "price_usd": "$49.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
   },
   {
     "country": "Slovensko",
@@ -151814,26 +151864,6 @@
     "data": "3 GB",
     "validity": "15",
     "price_usd": "$76.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
-    "country": "Arménie",
-    "data": "3 GB",
-    "validity": "15",
-    "price_usd": "$41.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
-    "country": "Arménie",
-    "data": "3 GB",
-    "validity": "30",
-    "price_usd": "$62.99",
     "provider": "Global YO",
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
@@ -151870,6 +151900,16 @@
     "dataRange": "2–5"
   },
   {
+    "country": "Srbsko",
+    "data": "3 GB",
+    "validity": "30",
+    "price_usd": "$49.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
     "country": "Kypr",
     "data": "3 GB",
     "validity": "15",
@@ -151880,30 +151920,40 @@
     "dataRange": "2–5"
   },
   {
-    "country": "Katar",
-    "data": "3 GB",
-    "validity": "7",
-    "price_usd": "$24.99",
-    "provider": "Global YO",
-    "validityRange": "1–7",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
-    "country": "Srbsko",
+    "country": "Saúdská Arábie",
     "data": "3 GB",
     "validity": "15",
-    "price_usd": "$7.99",
+    "price_usd": "$37.99",
     "provider": "Global YO",
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "2–5"
   },
   {
-    "country": "Brunej",
+    "country": "Karibik",
+    "data": "3 GB",
+    "validity": "3",
+    "price_usd": "$26.99",
+    "provider": "Global YO",
+    "validityRange": "1–7",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
+    "country": "Arménie",
+    "data": "3 GB",
+    "validity": "30",
+    "price_usd": "$62.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
+    "country": "Katar",
     "data": "3 GB",
     "validity": "7",
-    "price_usd": "$37.99",
+    "price_usd": "$24.99",
     "provider": "Global YO",
     "validityRange": "1–7",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
@@ -151970,6 +152020,26 @@
     "dataRange": "11–20"
   },
   {
+    "country": "Brunej",
+    "data": "3 GB",
+    "validity": "7",
+    "price_usd": "$37.99",
+    "provider": "Global YO",
+    "validityRange": "1–7",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
+    "country": "Srbsko",
+    "data": "3 GB",
+    "validity": "15",
+    "price_usd": "$7.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
     "country": "Srbsko",
     "data": "5 GB",
     "validity": "15",
@@ -152030,20 +152100,20 @@
     "dataRange": "2–5"
   },
   {
-    "country": "Alžírsko",
+    "country": "Spojené státy",
     "data": "3 GB",
     "validity": "15",
-    "price_usd": "$28.99",
+    "price_usd": "$37.79",
     "provider": "Global YO",
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "2–5"
   },
   {
-    "country": "Spojené státy",
+    "country": "Alžírsko",
     "data": "3 GB",
     "validity": "15",
-    "price_usd": "$37.79",
+    "price_usd": "$28.99",
     "provider": "Global YO",
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
@@ -152090,16 +152160,6 @@
     "dataRange": "21–50"
   },
   {
-    "country": "Spojené království",
-    "data": "5 GB",
-    "validity": "15",
-    "price_usd": "$11.49",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
     "country": "Řecko",
     "data": "100 GB",
     "validity": "60",
@@ -152110,16 +152170,6 @@
     "dataRange": "50+"
   },
   {
-    "country": "Guernsey",
-    "data": "20 GB",
-    "validity": "30",
-    "price_usd": "$32.39",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "11–20"
-  },
-  {
     "country": "Itálie",
     "data": "3 GB",
     "validity": "15",
@@ -152128,6 +152178,26 @@
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "2–5"
+  },
+  {
+    "country": "Spojené království",
+    "data": "5 GB",
+    "validity": "15",
+    "price_usd": "$11.49",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
+    "country": "Guernsey",
+    "data": "20 GB",
+    "validity": "30",
+    "price_usd": "$32.39",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "11–20"
   },
   {
     "country": "Evropa",
@@ -152150,36 +152220,6 @@
     "dataRange": "≤1"
   },
   {
-    "country": "Spojené království",
-    "data": "3 GB",
-    "validity": "30",
-    "price_usd": "$52.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
-    "country": "Austrálie",
-    "data": "5 GB",
-    "validity": "15",
-    "price_usd": "$10.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
-    "country": "Barbados",
-    "data": "3 GB",
-    "validity": "15",
-    "price_usd": "$15.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
     "country": "Britské Panenské ostrovy",
     "data": "1 GB",
     "validity": "3",
@@ -152194,6 +152234,26 @@
     "data": "3 GB",
     "validity": "15",
     "price_usd": "$50.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
+    "country": "Spojené království",
+    "data": "3 GB",
+    "validity": "30",
+    "price_usd": "$52.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
+    "country": "Barbados",
+    "data": "3 GB",
+    "validity": "15",
+    "price_usd": "$15.99",
     "provider": "Global YO",
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
@@ -152220,6 +152280,26 @@
     "dataRange": "6–10"
   },
   {
+    "country": "Gibraltar",
+    "data": "3 GB",
+    "validity": "15",
+    "price_usd": "$7.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
+    "country": "Austrálie",
+    "data": "5 GB",
+    "validity": "15",
+    "price_usd": "$10.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
     "country": "Dánsko",
     "data": "5 GB",
     "validity": "15",
@@ -152234,16 +152314,6 @@
     "data": "3 GB",
     "validity": "30",
     "price_usd": "$38.69",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
-    "country": "Gibraltar",
-    "data": "3 GB",
-    "validity": "15",
-    "price_usd": "$7.99",
     "provider": "Global YO",
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
@@ -152276,16 +152346,6 @@
     "price_usd": "$14.39",
     "provider": "Global YO",
     "validityRange": "1–7",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
-    "country": "Španělsko",
-    "data": "3 GB",
-    "validity": "15",
-    "price_usd": "$5.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "2–5"
   },
@@ -152328,6 +152388,16 @@
     "validityRange": "31–90",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "21–50"
+  },
+  {
+    "country": "Španělsko",
+    "data": "3 GB",
+    "validity": "15",
+    "price_usd": "$5.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
   },
   {
     "country": "Finsko",
@@ -152461,16 +152531,6 @@
   },
   {
     "country": "Kostarika",
-    "data": "3 GB",
-    "validity": "15",
-    "price_usd": "$10.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
-    "country": "Kostarika",
     "data": "5 GB",
     "validity": "15",
     "price_usd": "$11.99",
@@ -152496,6 +152556,16 @@
     "price_usd": "$14.39",
     "provider": "Global YO",
     "validityRange": "1–7",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
+    "country": "Kostarika",
+    "data": "3 GB",
+    "validity": "15",
+    "price_usd": "$10.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "2–5"
   },
@@ -152650,16 +152720,6 @@
     "dataRange": "2–5"
   },
   {
-    "country": "Senegal",
-    "data": "3 GB",
-    "validity": "30",
-    "price_usd": "$92.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
     "country": "Eswatini",
     "data": "5 GB",
     "validity": "15",
@@ -152750,6 +152810,16 @@
     "dataRange": "2–5"
   },
   {
+    "country": "Senegal",
+    "data": "3 GB",
+    "validity": "30",
+    "price_usd": "$92.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
     "country": "Alžírsko",
     "data": "50 GB",
     "validity": "45",
@@ -152768,26 +152838,6 @@
     "validityRange": "1–7",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "≤1"
-  },
-  {
-    "country": "Kongo – Kinshasa",
-    "data": "3 GB",
-    "validity": "15",
-    "price_usd": "$14.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
-    "country": "Dánsko",
-    "data": "3 GB",
-    "validity": "15",
-    "price_usd": "$7.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
   },
   {
     "country": "Izrael",
@@ -152838,6 +152888,26 @@
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "6–10"
+  },
+  {
+    "country": "Kongo – Kinshasa",
+    "data": "3 GB",
+    "validity": "15",
+    "price_usd": "$14.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
+    "country": "Dánsko",
+    "data": "3 GB",
+    "validity": "15",
+    "price_usd": "$7.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
   },
   {
     "country": "Asie",
@@ -152990,6 +153060,16 @@
     "dataRange": "6–10"
   },
   {
+    "country": "Japonsko",
+    "data": "3 GB",
+    "validity": "7",
+    "price_usd": "$21.99",
+    "provider": "Global YO",
+    "validityRange": "1–7",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
     "country": "Andorra",
     "data": "5 GB",
     "validity": "15",
@@ -153020,16 +153100,6 @@
     "dataRange": "≤1"
   },
   {
-    "country": "Japonsko",
-    "data": "3 GB",
-    "validity": "7",
-    "price_usd": "$21.99",
-    "provider": "Global YO",
-    "validityRange": "1–7",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
     "country": "Srbsko",
     "data": "100 GB",
     "validity": "60",
@@ -153054,6 +153124,16 @@
     "data": "5 GB",
     "validity": "15",
     "price_usd": "$17.49",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
+    "country": "Jordánsko",
+    "data": "3 GB",
+    "validity": "15",
+    "price_usd": "$39.99",
     "provider": "Global YO",
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
@@ -153088,16 +153168,6 @@
     "validityRange": "31–90",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "21–50"
-  },
-  {
-    "country": "Jordánsko",
-    "data": "3 GB",
-    "validity": "15",
-    "price_usd": "$39.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
   },
   {
     "country": "Jordánsko",
@@ -153170,16 +153240,6 @@
     "dataRange": "2–5"
   },
   {
-    "country": "Jordánsko",
-    "data": "3 GB",
-    "validity": "7",
-    "price_usd": "$24.99",
-    "provider": "Global YO",
-    "validityRange": "1–7",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
     "country": "Lichtenštejnsko",
     "data": "50 GB",
     "validity": "45",
@@ -153188,6 +153248,16 @@
     "validityRange": "31–90",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "21–50"
+  },
+  {
+    "country": "Jordánsko",
+    "data": "3 GB",
+    "validity": "7",
+    "price_usd": "$24.99",
+    "provider": "Global YO",
+    "validityRange": "1–7",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
   },
   {
     "country": "Mongolsko",
@@ -153208,6 +153278,16 @@
     "validityRange": "31–90",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "21–50"
+  },
+  {
+    "country": "Nigérie",
+    "data": "10 GB",
+    "validity": "30",
+    "price_usd": "$29.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "6–10"
   },
   {
     "country": "Karibik",
@@ -153271,16 +153351,6 @@
   },
   {
     "country": "Nigérie",
-    "data": "10 GB",
-    "validity": "30",
-    "price_usd": "$29.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "6–10"
-  },
-  {
-    "country": "Nigérie",
     "data": "100 GB",
     "validity": "60",
     "price_usd": "$105.99",
@@ -153320,16 +153390,6 @@
     "dataRange": "≤1"
   },
   {
-    "country": "Uganda",
-    "data": "3 GB",
-    "validity": "15",
-    "price_usd": "$16.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
     "country": "Kazachstán",
     "data": "1 GB",
     "validity": "3",
@@ -153338,6 +153398,16 @@
     "validityRange": "1–7",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "≤1"
+  },
+  {
+    "country": "Uganda",
+    "data": "3 GB",
+    "validity": "15",
+    "price_usd": "$16.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
   },
   {
     "country": "Kazachstán",
@@ -153430,10 +153500,10 @@
     "dataRange": "2–5"
   },
   {
-    "country": "Ekvádor",
+    "country": "Monako",
     "data": "3 GB",
     "validity": "15",
-    "price_usd": "$12.99",
+    "price_usd": "$28.59",
     "provider": "Global YO",
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
@@ -153460,26 +153530,6 @@
     "dataRange": "11–20"
   },
   {
-    "country": "Keňa",
-    "data": "100 GB",
-    "validity": "60",
-    "price_usd": "$112.99",
-    "provider": "Global YO",
-    "validityRange": "31–90",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "50+"
-  },
-  {
-    "country": "Monako",
-    "data": "3 GB",
-    "validity": "15",
-    "price_usd": "$28.59",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
     "country": "Mongolsko",
     "data": "3 GB",
     "validity": "15",
@@ -153490,6 +153540,26 @@
     "dataRange": "2–5"
   },
   {
+    "country": "Ekvádor",
+    "data": "3 GB",
+    "validity": "15",
+    "price_usd": "$12.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
+    "country": "Keňa",
+    "data": "100 GB",
+    "validity": "60",
+    "price_usd": "$112.99",
+    "provider": "Global YO",
+    "validityRange": "31–90",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "50+"
+  },
+  {
     "country": "Mongolsko",
     "data": "100 GB",
     "validity": "60",
@@ -153498,16 +153568,6 @@
     "validityRange": "31–90",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "50+"
-  },
-  {
-    "country": "Chile",
-    "data": "3 GB",
-    "validity": "15",
-    "price_usd": "$10.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
   },
   {
     "country": "Kazachstán",
@@ -153530,16 +153590,6 @@
     "dataRange": "6–10"
   },
   {
-    "country": "Keňa",
-    "data": "3 GB",
-    "validity": "15",
-    "price_usd": "$15.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
     "country": "Malajsie",
     "data": "10 GB",
     "validity": "30",
@@ -153550,12 +153600,12 @@
     "dataRange": "6–10"
   },
   {
-    "country": "Mexiko",
+    "country": "Keňa",
     "data": "3 GB",
-    "validity": "3",
-    "price_usd": "$14.99",
+    "validity": "15",
+    "price_usd": "$15.99",
     "provider": "Global YO",
-    "validityRange": "1–7",
+    "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "2–5"
   },
@@ -153566,6 +153616,26 @@
     "price_usd": "$13.59",
     "provider": "Global YO",
     "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
+    "country": "Chile",
+    "data": "3 GB",
+    "validity": "15",
+    "price_usd": "$10.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
+    "country": "Mexiko",
+    "data": "3 GB",
+    "validity": "3",
+    "price_usd": "$14.99",
+    "provider": "Global YO",
+    "validityRange": "1–7",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "2–5"
   },
@@ -153588,16 +153658,6 @@
     "validityRange": "31–90",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "50+"
-  },
-  {
-    "country": "Seychely",
-    "data": "3 GB",
-    "validity": "15",
-    "price_usd": "$16.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
   },
   {
     "country": "Španělsko",
@@ -153650,6 +153710,16 @@
     "dataRange": "50+"
   },
   {
+    "country": "Seychely",
+    "data": "3 GB",
+    "validity": "15",
+    "price_usd": "$16.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
     "country": "Ukrajina",
     "data": "5 GB",
     "validity": "15",
@@ -153700,6 +153770,16 @@
     "dataRange": "11–20"
   },
   {
+    "country": "Finsko",
+    "data": "3 GB",
+    "validity": "15",
+    "price_usd": "$7.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
     "country": "Andorra",
     "data": "3 GB",
     "validity": "7",
@@ -153730,10 +153810,10 @@
     "dataRange": "6–10"
   },
   {
-    "country": "Finsko",
+    "country": "Kyrgyzstán",
     "data": "3 GB",
     "validity": "15",
-    "price_usd": "$7.99",
+    "price_usd": "$41.99",
     "provider": "Global YO",
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
@@ -153768,16 +153848,6 @@
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "6–10"
-  },
-  {
-    "country": "Kyrgyzstán",
-    "data": "3 GB",
-    "validity": "15",
-    "price_usd": "$41.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
   },
   {
     "country": "Papua-Nová Guinea",
@@ -153870,6 +153940,16 @@
     "dataRange": "2–5"
   },
   {
+    "country": "Indie",
+    "data": "3 GB",
+    "validity": "30",
+    "price_usd": "$72.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
     "country": "Čína",
     "data": "3 GB",
     "validity": "15",
@@ -153884,16 +153964,6 @@
     "data": "3 GB",
     "validity": "15",
     "price_usd": "$24.64",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
-    "country": "Indie",
-    "data": "3 GB",
-    "validity": "30",
-    "price_usd": "$72.99",
     "provider": "Global YO",
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
@@ -154030,6 +154100,16 @@
     "dataRange": "≤1"
   },
   {
+    "country": "Filipíny",
+    "data": "3 GB",
+    "validity": "15",
+    "price_usd": "$6.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
     "country": "Kyrgyzstán",
     "data": "20 GB",
     "validity": "30",
@@ -154054,16 +154134,6 @@
     "data": "5 GB",
     "validity": "15",
     "price_usd": "$20.39",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
-    "country": "Filipíny",
-    "data": "3 GB",
-    "validity": "15",
-    "price_usd": "$6.99",
     "provider": "Global YO",
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
@@ -154150,16 +154220,6 @@
     "dataRange": "2–5"
   },
   {
-    "country": "Jihoafrická republika",
-    "data": "3 GB",
-    "validity": "30",
-    "price_usd": "$72.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
     "country": "Turecko",
     "data": "3 GB",
     "validity": "7",
@@ -154178,6 +154238,16 @@
     "validityRange": "1–7",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "≤1"
+  },
+  {
+    "country": "Jihoafrická republika",
+    "data": "3 GB",
+    "validity": "30",
+    "price_usd": "$72.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
   },
   {
     "country": "Indie",
@@ -154200,16 +154270,6 @@
     "dataRange": "11–20"
   },
   {
-    "country": "Spojené království",
-    "data": "3 GB",
-    "validity": "7",
-    "price_usd": "$21.99",
-    "provider": "Global YO",
-    "validityRange": "1–7",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
     "country": "Island",
     "data": "20 GB",
     "validity": "30",
@@ -154218,6 +154278,16 @@
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "11–20"
+  },
+  {
+    "country": "Spojené království",
+    "data": "3 GB",
+    "validity": "7",
+    "price_usd": "$21.99",
+    "provider": "Global YO",
+    "validityRange": "1–7",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
   },
   {
     "country": "Jihoafrická republika",
@@ -154248,16 +154318,6 @@
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "6–10"
-  },
-  {
-    "country": "Slovensko",
-    "data": "3 GB",
-    "validity": "15",
-    "price_usd": "$7.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
   },
   {
     "country": "Celý svět",
@@ -154300,16 +154360,6 @@
     "dataRange": "6–10"
   },
   {
-    "country": "Tunisko",
-    "data": "3 GB",
-    "validity": "7",
-    "price_usd": "$25.99",
-    "provider": "Global YO",
-    "validityRange": "1–7",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
     "country": "Andorra",
     "data": "100 GB",
     "validity": "60",
@@ -154318,16 +154368,6 @@
     "validityRange": "31–90",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "50+"
-  },
-  {
-    "country": "Uganda",
-    "data": "10 GB",
-    "validity": "30",
-    "price_usd": "$39.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "6–10"
   },
   {
     "country": "Anguilla",
@@ -154370,12 +154410,22 @@
     "dataRange": "21–50"
   },
   {
-    "country": "Maledivy",
+    "country": "Slovensko",
     "data": "3 GB",
     "validity": "15",
-    "price_usd": "$27.99",
+    "price_usd": "$7.99",
     "provider": "Global YO",
     "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
+    "country": "Tunisko",
+    "data": "3 GB",
+    "validity": "7",
+    "price_usd": "$25.99",
+    "provider": "Global YO",
+    "validityRange": "1–7",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "2–5"
   },
@@ -154410,10 +154460,30 @@
     "dataRange": "2–5"
   },
   {
+    "country": "Laos",
+    "data": "3 GB",
+    "validity": "30",
+    "price_usd": "$79.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
     "country": "Antigua a Barbuda",
     "data": "5 GB",
     "validity": "15",
     "price_usd": "$17.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
+    "country": "Laos",
+    "data": "3 GB",
+    "validity": "15",
+    "price_usd": "$52.99",
     "provider": "Global YO",
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
@@ -154444,36 +154514,6 @@
     "data": "3 GB",
     "validity": "3",
     "price_usd": "$16.19",
-    "provider": "Global YO",
-    "validityRange": "1–7",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
-    "country": "Laos",
-    "data": "3 GB",
-    "validity": "15",
-    "price_usd": "$52.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
-    "country": "Laos",
-    "data": "3 GB",
-    "validity": "30",
-    "price_usd": "$79.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
-    "country": "Kambodža",
-    "data": "3 GB",
-    "validity": "7",
-    "price_usd": "$33.99",
     "provider": "Global YO",
     "validityRange": "1–7",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
@@ -154520,6 +154560,16 @@
     "dataRange": "2–5"
   },
   {
+    "country": "Kambodža",
+    "data": "3 GB",
+    "validity": "7",
+    "price_usd": "$33.99",
+    "provider": "Global YO",
+    "validityRange": "1–7",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
     "country": "Bolívie",
     "data": "3 GB",
     "validity": "7",
@@ -154548,16 +154598,6 @@
     "validityRange": "31–90",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "50+"
-  },
-  {
-    "country": "Ekvádor",
-    "data": "3 GB",
-    "validity": "30",
-    "price_usd": "$92.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
   },
   {
     "country": "Samoa",
@@ -154590,26 +154630,6 @@
     "dataRange": "21–50"
   },
   {
-    "country": "Jamajka",
-    "data": "3 GB",
-    "validity": "15",
-    "price_usd": "$15.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
-    "country": "Kazachstán",
-    "data": "3 GB",
-    "validity": "15",
-    "price_usd": "$28.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
     "country": "Martinik",
     "data": "10 GB",
     "validity": "30",
@@ -154628,6 +154648,36 @@
     "validityRange": "31–90",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "21–50"
+  },
+  {
+    "country": "Jamajka",
+    "data": "3 GB",
+    "validity": "15",
+    "price_usd": "$15.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
+    "country": "Ekvádor",
+    "data": "3 GB",
+    "validity": "30",
+    "price_usd": "$92.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
+    "country": "Kazachstán",
+    "data": "3 GB",
+    "validity": "15",
+    "price_usd": "$28.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
   },
   {
     "country": "Seychely",
@@ -154810,14 +154860,14 @@
     "dataRange": "2–5"
   },
   {
-    "country": "Bosna a Hercegovina",
-    "data": "3 GB",
-    "validity": "15",
-    "price_usd": "$32.99",
+    "country": "Jihoafrická republika",
+    "data": "100 GB",
+    "validity": "60",
+    "price_usd": "$76.49",
     "provider": "Global YO",
-    "validityRange": "15–30",
+    "validityRange": "31–90",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
+    "dataRange": "50+"
   },
   {
     "country": "Kuba",
@@ -154880,22 +154930,12 @@
     "dataRange": "50+"
   },
   {
-    "country": "Jihoafrická republika",
-    "data": "100 GB",
-    "validity": "60",
-    "price_usd": "$76.49",
-    "provider": "Global YO",
-    "validityRange": "31–90",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "50+"
-  },
-  {
-    "country": "Saúdská Arábie",
+    "country": "Bosna a Hercegovina",
     "data": "3 GB",
-    "validity": "3",
-    "price_usd": "$12.99",
+    "validity": "15",
+    "price_usd": "$32.99",
     "provider": "Global YO",
-    "validityRange": "1–7",
+    "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "2–5"
   },
@@ -154920,10 +154960,10 @@
     "dataRange": "6–10"
   },
   {
-    "country": "Arménie",
+    "country": "Saúdská Arábie",
     "data": "3 GB",
-    "validity": "7",
-    "price_usd": "$25.99",
+    "validity": "3",
+    "price_usd": "$12.99",
     "provider": "Global YO",
     "validityRange": "1–7",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
@@ -154970,10 +155010,20 @@
     "dataRange": "6–10"
   },
   {
-    "country": "Tchaj-wan",
+    "country": "Arménie",
     "data": "3 GB",
     "validity": "7",
-    "price_usd": "$17.99",
+    "price_usd": "$25.99",
+    "provider": "Global YO",
+    "validityRange": "1–7",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
+    "country": "Nový Zéland",
+    "data": "3 GB",
+    "validity": "3",
+    "price_usd": "$8.99",
     "provider": "Global YO",
     "validityRange": "1–7",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
@@ -154988,6 +155038,16 @@
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "6–10"
+  },
+  {
+    "country": "Tchaj-wan",
+    "data": "3 GB",
+    "validity": "7",
+    "price_usd": "$17.99",
+    "provider": "Global YO",
+    "validityRange": "1–7",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
   },
   {
     "country": "Ázerbájdžán",
@@ -155028,16 +155088,6 @@
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "11–20"
-  },
-  {
-    "country": "Nový Zéland",
-    "data": "3 GB",
-    "validity": "3",
-    "price_usd": "$8.99",
-    "provider": "Global YO",
-    "validityRange": "1–7",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
   },
   {
     "country": "Niger",
@@ -155120,30 +155170,10 @@
     "dataRange": "≤1"
   },
   {
-    "country": "Jižní Korea",
-    "data": "3 GB",
-    "validity": "7",
-    "price_usd": "$17.99",
-    "provider": "Global YO",
-    "validityRange": "1–7",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
     "country": "Súdán",
     "data": "3 GB",
     "validity": "15",
     "price_usd": "$109.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
-    "country": "Tanzanie",
-    "data": "5 GB",
-    "validity": "15",
-    "price_usd": "$20.99",
     "provider": "Global YO",
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
@@ -155160,14 +155190,24 @@
     "dataRange": "2–5"
   },
   {
-    "country": "Guinea-Bissau",
-    "data": "20 GB",
-    "validity": "30",
-    "price_usd": "$46.99",
+    "country": "Tanzanie",
+    "data": "5 GB",
+    "validity": "15",
+    "price_usd": "$20.99",
     "provider": "Global YO",
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "11–20"
+    "dataRange": "2–5"
+  },
+  {
+    "country": "Jižní Korea",
+    "data": "3 GB",
+    "validity": "7",
+    "price_usd": "$17.99",
+    "provider": "Global YO",
+    "validityRange": "1–7",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
   },
   {
     "country": "Irák",
@@ -155178,6 +155218,16 @@
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "2–5"
+  },
+  {
+    "country": "Guinea-Bissau",
+    "data": "20 GB",
+    "validity": "30",
+    "price_usd": "$46.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "11–20"
   },
   {
     "country": "Japonsko",
@@ -155240,6 +155290,16 @@
     "dataRange": "2–5"
   },
   {
+    "country": "Černá Hora",
+    "data": "10 GB",
+    "validity": "30",
+    "price_usd": "$9.74",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "6–10"
+  },
+  {
     "country": "Spojené království",
     "data": "3 GB",
     "validity": "15",
@@ -155260,44 +155320,14 @@
     "dataRange": "50+"
   },
   {
-    "country": "Kyrgyzstán",
-    "data": "3 GB",
-    "validity": "7",
-    "price_usd": "$25.99",
-    "provider": "Global YO",
-    "validityRange": "1–7",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
-    "country": "Kyrgyzstán",
-    "data": "3 GB",
-    "validity": "30",
-    "price_usd": "$62.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
-    "country": "Malta",
+    "country": "Svatý Vincenc a Grenadiny",
     "data": "3 GB",
     "validity": "15",
-    "price_usd": "$7.99",
+    "price_usd": "$16.99",
     "provider": "Global YO",
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "2–5"
-  },
-  {
-    "country": "Černá Hora",
-    "data": "10 GB",
-    "validity": "30",
-    "price_usd": "$9.74",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "6–10"
   },
   {
     "country": "Norsko",
@@ -155320,12 +155350,32 @@
     "dataRange": "2–5"
   },
   {
-    "country": "Svatý Vincenc a Grenadiny",
+    "country": "Malta",
     "data": "3 GB",
     "validity": "15",
-    "price_usd": "$16.99",
+    "price_usd": "$7.99",
     "provider": "Global YO",
     "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
+    "country": "Kyrgyzstán",
+    "data": "3 GB",
+    "validity": "30",
+    "price_usd": "$62.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
+    "country": "Kyrgyzstán",
+    "data": "3 GB",
+    "validity": "7",
+    "price_usd": "$25.99",
+    "provider": "Global YO",
+    "validityRange": "1–7",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "2–5"
   },
@@ -155430,30 +155480,10 @@
     "dataRange": "2–5"
   },
   {
-    "country": "Anguilla",
-    "data": "20 GB",
-    "validity": "30",
-    "price_usd": "$51.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "11–20"
-  },
-  {
     "country": "Řecko",
     "data": "3 GB",
     "validity": "15",
     "price_usd": "$26.39",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
-    "country": "Hongkong – ZAO Číny",
-    "data": "3 GB",
-    "validity": "30",
-    "price_usd": "$52.99",
     "provider": "Global YO",
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
@@ -155468,6 +155498,26 @@
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "11–20"
+  },
+  {
+    "country": "Anguilla",
+    "data": "20 GB",
+    "validity": "30",
+    "price_usd": "$51.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "11–20"
+  },
+  {
+    "country": "Hongkong – ZAO Číny",
+    "data": "3 GB",
+    "validity": "30",
+    "price_usd": "$52.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
   },
   {
     "country": "Kajmanské ostrovy",
@@ -155551,13 +155601,13 @@
   },
   {
     "country": "Laos",
-    "data": "1 GB",
-    "validity": "3",
-    "price_usd": "$6.89",
+    "data": "50 GB",
+    "validity": "45",
+    "price_usd": "$62.99",
     "provider": "Global YO",
-    "validityRange": "1–7",
+    "validityRange": "31–90",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "≤1"
+    "dataRange": "21–50"
   },
   {
     "country": "Laos",
@@ -155568,6 +155618,16 @@
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "2–5"
+  },
+  {
+    "country": "Laos",
+    "data": "1 GB",
+    "validity": "3",
+    "price_usd": "$6.89",
+    "provider": "Global YO",
+    "validityRange": "1–7",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "≤1"
   },
   {
     "country": "Laos",
@@ -155601,16 +155661,6 @@
   },
   {
     "country": "Laos",
-    "data": "50 GB",
-    "validity": "45",
-    "price_usd": "$62.99",
-    "provider": "Global YO",
-    "validityRange": "31–90",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "21–50"
-  },
-  {
-    "country": "Laos",
     "data": "100 GB",
     "validity": "60",
     "price_usd": "$91.99",
@@ -155636,6 +155686,16 @@
     "price_usd": "$51.99",
     "provider": "Global YO",
     "validityRange": "1–7",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
+    "country": "Palestinská území",
+    "data": "3 GB",
+    "validity": "15",
+    "price_usd": "$12.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "2–5"
   },
@@ -155730,10 +155790,10 @@
     "dataRange": "2–5"
   },
   {
-    "country": "Palestinská území",
+    "country": "Hongkong – ZAO Číny",
     "data": "3 GB",
     "validity": "15",
-    "price_usd": "$12.99",
+    "price_usd": "$7.99",
     "provider": "Global YO",
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
@@ -155744,16 +155804,6 @@
     "data": "3 GB",
     "validity": "15",
     "price_usd": "$76.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
-    "country": "Hongkong – ZAO Číny",
-    "data": "3 GB",
-    "validity": "15",
-    "price_usd": "$7.99",
     "provider": "Global YO",
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
@@ -155842,16 +155892,6 @@
   {
     "country": "Curaçao",
     "data": "3 GB",
-    "validity": "3",
-    "price_usd": "$26.99",
-    "provider": "Global YO",
-    "validityRange": "1–7",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
-    "country": "Curaçao",
-    "data": "3 GB",
     "validity": "7",
     "price_usd": "$47.99",
     "provider": "Global YO",
@@ -155862,10 +155902,10 @@
   {
     "country": "Curaçao",
     "data": "3 GB",
-    "validity": "15",
-    "price_usd": "$76.99",
+    "validity": "3",
+    "price_usd": "$26.99",
     "provider": "Global YO",
-    "validityRange": "15–30",
+    "validityRange": "1–7",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "2–5"
   },
@@ -155874,6 +155914,16 @@
     "data": "3 GB",
     "validity": "15",
     "price_usd": "$49.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
+    "country": "Curaçao",
+    "data": "3 GB",
+    "validity": "15",
+    "price_usd": "$76.99",
     "provider": "Global YO",
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
@@ -155896,6 +155946,36 @@
     "price_usd": "$14.39",
     "provider": "Global YO",
     "validityRange": "1–7",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
+    "country": "Lesotho",
+    "data": "3 GB",
+    "validity": "30",
+    "price_usd": "$230.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
+    "country": "Lesotho",
+    "data": "3 GB",
+    "validity": "7",
+    "price_usd": "$94.99",
+    "provider": "Global YO",
+    "validityRange": "1–7",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
+    "country": "Lesotho",
+    "data": "3 GB",
+    "validity": "15",
+    "price_usd": "$153.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "2–5"
   },
@@ -155970,10 +156050,10 @@
     "dataRange": "2–5"
   },
   {
-    "country": "Lesotho",
+    "country": "Evropa",
     "data": "3 GB",
-    "validity": "7",
-    "price_usd": "$94.99",
+    "validity": "3",
+    "price_usd": "$10.19",
     "provider": "Global YO",
     "validityRange": "1–7",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
@@ -155983,29 +156063,9 @@
     "country": "Lesotho",
     "data": "3 GB",
     "validity": "15",
-    "price_usd": "$153.99",
+    "price_usd": "$34.99",
     "provider": "Global YO",
     "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
-    "country": "Lesotho",
-    "data": "3 GB",
-    "validity": "30",
-    "price_usd": "$230.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
-    "country": "Evropa",
-    "data": "3 GB",
-    "validity": "3",
-    "price_usd": "$10.19",
-    "provider": "Global YO",
-    "validityRange": "1–7",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "2–5"
   },
@@ -156028,16 +156088,6 @@
     "validityRange": "1–7",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "≤1"
-  },
-  {
-    "country": "Lesotho",
-    "data": "3 GB",
-    "validity": "15",
-    "price_usd": "$34.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
   },
   {
     "country": "Lesotho",
@@ -156081,16 +156131,6 @@
   },
   {
     "country": "Libérie",
-    "data": "1 GB",
-    "validity": "3",
-    "price_usd": "$9.89",
-    "provider": "Global YO",
-    "validityRange": "1–7",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "≤1"
-  },
-  {
-    "country": "Libérie",
     "data": "3 GB",
     "validity": "15",
     "price_usd": "$17.99",
@@ -156098,6 +156138,16 @@
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "2–5"
+  },
+  {
+    "country": "Libérie",
+    "data": "1 GB",
+    "validity": "3",
+    "price_usd": "$9.89",
+    "provider": "Global YO",
+    "validityRange": "1–7",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "≤1"
   },
   {
     "country": "Libérie",
@@ -156151,16 +156201,6 @@
   },
   {
     "country": "Fidži",
-    "data": "1 GB",
-    "validity": "3",
-    "price_usd": "$8.89",
-    "provider": "Global YO",
-    "validityRange": "1–7",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "≤1"
-  },
-  {
-    "country": "Fidži",
     "data": "3 GB",
     "validity": "15",
     "price_usd": "$15.99",
@@ -156168,6 +156208,16 @@
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "2–5"
+  },
+  {
+    "country": "Fidži",
+    "data": "1 GB",
+    "validity": "3",
+    "price_usd": "$8.89",
+    "provider": "Global YO",
+    "validityRange": "1–7",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "≤1"
   },
   {
     "country": "Fidži",
@@ -156270,14 +156320,14 @@
     "dataRange": "11–20"
   },
   {
-    "country": "Salvador",
-    "data": "10 GB",
-    "validity": "30",
-    "price_usd": "$17.59",
+    "country": "Litva",
+    "data": "3 GB",
+    "validity": "15",
+    "price_usd": "$7.99",
     "provider": "Global YO",
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "6–10"
+    "dataRange": "2–5"
   },
   {
     "country": "Lichtenštejnsko",
@@ -156288,6 +156338,16 @@
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "2–5"
+  },
+  {
+    "country": "Salvador",
+    "data": "10 GB",
+    "validity": "30",
+    "price_usd": "$17.59",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "6–10"
   },
   {
     "country": "Lichtenštejnsko",
@@ -156304,16 +156364,6 @@
     "data": "3 GB",
     "validity": "15",
     "price_usd": "$24.64",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
-    "country": "Litva",
-    "data": "3 GB",
-    "validity": "15",
-    "price_usd": "$7.99",
     "provider": "Global YO",
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
@@ -156430,6 +156480,16 @@
     "dataRange": "≤1"
   },
   {
+    "country": "Irák",
+    "data": "3 GB",
+    "validity": "3",
+    "price_usd": "$17.99",
+    "provider": "Global YO",
+    "validityRange": "1–7",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
     "country": "Francouzská Polynésie",
     "data": "10 GB",
     "validity": "30",
@@ -156438,6 +156498,16 @@
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "6–10"
+  },
+  {
+    "country": "Irák",
+    "data": "3 GB",
+    "validity": "30",
+    "price_usd": "$75.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
   },
   {
     "country": "Francouzská Polynésie",
@@ -156466,26 +156536,6 @@
     "price_usd": "$18.89",
     "provider": "Global YO",
     "validityRange": "1–7",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
-    "country": "Irák",
-    "data": "3 GB",
-    "validity": "3",
-    "price_usd": "$17.99",
-    "provider": "Global YO",
-    "validityRange": "1–7",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
-    "country": "Irák",
-    "data": "3 GB",
-    "validity": "30",
-    "price_usd": "$75.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "2–5"
   },
@@ -156551,16 +156601,6 @@
   },
   {
     "country": "Albánie",
-    "data": "3 GB",
-    "validity": "15",
-    "price_usd": "$7.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
-    "country": "Albánie",
     "data": "5 GB",
     "validity": "15",
     "price_usd": "$8.39",
@@ -156581,6 +156621,16 @@
   },
   {
     "country": "Ghana",
+    "data": "20 GB",
+    "validity": "30",
+    "price_usd": "$33.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "11–20"
+  },
+  {
+    "country": "Ghana",
     "data": "3 GB",
     "validity": "15",
     "price_usd": "$11.99",
@@ -156590,14 +156640,14 @@
     "dataRange": "2–5"
   },
   {
-    "country": "Ghana",
-    "data": "20 GB",
-    "validity": "30",
-    "price_usd": "$33.99",
+    "country": "Albánie",
+    "data": "3 GB",
+    "validity": "15",
+    "price_usd": "$7.99",
     "provider": "Global YO",
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "11–20"
+    "dataRange": "2–5"
   },
   {
     "country": "Ghana",
@@ -156621,16 +156671,6 @@
   },
   {
     "country": "Kajmanské ostrovy",
-    "data": "10 GB",
-    "validity": "30",
-    "price_usd": "$28.04",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "6–10"
-  },
-  {
-    "country": "Kajmanské ostrovy",
     "data": "20 GB",
     "validity": "30",
     "price_usd": "$48.99",
@@ -156638,6 +156678,16 @@
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "11–20"
+  },
+  {
+    "country": "Kajmanské ostrovy",
+    "data": "10 GB",
+    "validity": "30",
+    "price_usd": "$28.04",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "6–10"
   },
   {
     "country": "Ghana",
@@ -156720,6 +156770,26 @@
     "dataRange": "≤1"
   },
   {
+    "country": "Madagaskar",
+    "data": "3 GB",
+    "validity": "15",
+    "price_usd": "$12.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
+    "country": "Alžírsko",
+    "data": "3 GB",
+    "validity": "15",
+    "price_usd": "$7.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
     "country": "Celý svět",
     "data": "3 GB",
     "validity": "30",
@@ -156738,16 +156808,6 @@
     "validityRange": "1–7",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "≤1"
-  },
-  {
-    "country": "Alžírsko",
-    "data": "3 GB",
-    "validity": "15",
-    "price_usd": "$7.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
   },
   {
     "country": "Alžírsko",
@@ -156784,16 +156844,6 @@
     "data": "5 GB",
     "validity": "15",
     "price_usd": "$4.50",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
-    "country": "Madagaskar",
-    "data": "3 GB",
-    "validity": "15",
-    "price_usd": "$12.99",
     "provider": "Global YO",
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
@@ -156840,6 +156890,16 @@
     "dataRange": "2–5"
   },
   {
+    "country": "Malajsie",
+    "data": "3 GB",
+    "validity": "15",
+    "price_usd": "$5.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
     "country": "Austrálie",
     "data": "10 GB",
     "validity": "30",
@@ -156851,13 +156911,23 @@
   },
   {
     "country": "Austrálie",
-    "data": "20 GB",
+    "data": "100 GB",
+    "validity": "60",
+    "price_usd": "$52.99",
+    "provider": "Global YO",
+    "validityRange": "31–90",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "50+"
+  },
+  {
+    "country": "Maledivy",
+    "data": "10 GB",
     "validity": "30",
-    "price_usd": "$17.99",
+    "price_usd": "$54.99",
     "provider": "Global YO",
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "11–20"
+    "dataRange": "6–10"
   },
   {
     "country": "Austrálie",
@@ -156868,16 +156938,6 @@
     "validityRange": "31–90",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "21–50"
-  },
-  {
-    "country": "Austrálie",
-    "data": "100 GB",
-    "validity": "60",
-    "price_usd": "$52.99",
-    "provider": "Global YO",
-    "validityRange": "31–90",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "50+"
   },
   {
     "country": "Malawi",
@@ -156920,6 +156980,16 @@
     "dataRange": "50+"
   },
   {
+    "country": "Austrálie",
+    "data": "20 GB",
+    "validity": "30",
+    "price_usd": "$17.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "11–20"
+  },
+  {
     "country": "Malajsie",
     "data": "1 GB",
     "validity": "3",
@@ -156930,26 +157000,6 @@
     "dataRange": "≤1"
   },
   {
-    "country": "Malajsie",
-    "data": "3 GB",
-    "validity": "15",
-    "price_usd": "$5.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
-    "country": "Maledivy",
-    "data": "10 GB",
-    "validity": "30",
-    "price_usd": "$54.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "6–10"
-  },
-  {
     "country": "Celý svět",
     "data": "10 GB",
     "validity": "180",
@@ -156958,6 +157008,16 @@
     "validityRange": "91+",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "6–10"
+  },
+  {
+    "country": "Martinik",
+    "data": "3 GB",
+    "validity": "15",
+    "price_usd": "$8.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
   },
   {
     "country": "Celý svět",
@@ -156990,16 +157050,6 @@
     "dataRange": "50+"
   },
   {
-    "country": "Martinik",
-    "data": "3 GB",
-    "validity": "15",
-    "price_usd": "$8.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
     "country": "Mauricius",
     "data": "50 GB",
     "validity": "45",
@@ -157014,6 +157064,16 @@
     "data": "5 GB",
     "validity": "15",
     "price_usd": "$5.85",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
+    "country": "Černá Hora",
+    "data": "3 GB",
+    "validity": "30",
+    "price_usd": "$42.99",
     "provider": "Global YO",
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
@@ -157060,16 +157120,6 @@
     "dataRange": "2–5"
   },
   {
-    "country": "Černá Hora",
-    "data": "3 GB",
-    "validity": "30",
-    "price_usd": "$42.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
     "country": "Chile",
     "data": "10 GB",
     "validity": "30",
@@ -157098,6 +157148,16 @@
     "validityRange": "31–90",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "21–50"
+  },
+  {
+    "country": "Maroko",
+    "data": "3 GB",
+    "validity": "15",
+    "price_usd": "$11.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
   },
   {
     "country": "Chile",
@@ -157138,16 +157198,6 @@
     "validityRange": "31–90",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "50+"
-  },
-  {
-    "country": "Maroko",
-    "data": "3 GB",
-    "validity": "15",
-    "price_usd": "$11.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
   },
   {
     "country": "Maroko",
@@ -157260,10 +157310,10 @@
     "dataRange": "21–50"
   },
   {
-    "country": "Honduras",
+    "country": "Nepál",
     "data": "3 GB",
     "validity": "15",
-    "price_usd": "$9.99",
+    "price_usd": "$17.99",
     "provider": "Global YO",
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
@@ -157300,10 +157350,10 @@
     "dataRange": "2–5"
   },
   {
-    "country": "Nepál",
+    "country": "Honduras",
     "data": "3 GB",
     "validity": "15",
-    "price_usd": "$17.99",
+    "price_usd": "$9.99",
     "provider": "Global YO",
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
@@ -157471,9 +157521,9 @@
   },
   {
     "country": "Dominika",
-    "data": "3 GB",
+    "data": "5 GB",
     "validity": "15",
-    "price_usd": "$16.99",
+    "price_usd": "$17.99",
     "provider": "Global YO",
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
@@ -157481,9 +157531,9 @@
   },
   {
     "country": "Dominika",
-    "data": "5 GB",
+    "data": "3 GB",
     "validity": "15",
-    "price_usd": "$17.99",
+    "price_usd": "$16.99",
     "provider": "Global YO",
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
@@ -157541,16 +157591,6 @@
   },
   {
     "country": "Francie",
-    "data": "1 GB",
-    "validity": "3",
-    "price_usd": "$4.89",
-    "provider": "Global YO",
-    "validityRange": "1–7",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "≤1"
-  },
-  {
-    "country": "Francie",
     "data": "3 GB",
     "validity": "15",
     "price_usd": "$7.99",
@@ -157558,6 +157598,16 @@
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "2–5"
+  },
+  {
+    "country": "Francie",
+    "data": "1 GB",
+    "validity": "3",
+    "price_usd": "$4.89",
+    "provider": "Global YO",
+    "validityRange": "1–7",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "≤1"
   },
   {
     "country": "Francie",
@@ -157602,8 +157652,8 @@
   {
     "country": "Severní Amerika",
     "data": "3 GB",
-    "validity": "15",
-    "price_usd": "$54.99",
+    "validity": "30",
+    "price_usd": "$82.99",
     "provider": "Global YO",
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
@@ -157612,8 +157662,8 @@
   {
     "country": "Severní Amerika",
     "data": "3 GB",
-    "validity": "30",
-    "price_usd": "$82.99",
+    "validity": "15",
+    "price_usd": "$54.99",
     "provider": "Global YO",
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
@@ -157641,16 +157691,6 @@
   },
   {
     "country": "Grenada",
-    "data": "5 GB",
-    "validity": "15",
-    "price_usd": "$17.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
-    "country": "Grenada",
     "data": "20 GB",
     "validity": "30",
     "price_usd": "$48.99",
@@ -157658,6 +157698,16 @@
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "11–20"
+  },
+  {
+    "country": "Grenada",
+    "data": "5 GB",
+    "validity": "15",
+    "price_usd": "$17.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
   },
   {
     "country": "Guernsey",
@@ -157711,16 +157761,6 @@
   },
   {
     "country": "Indonésie",
-    "data": "1 GB",
-    "validity": "3",
-    "price_usd": "$3.89",
-    "provider": "Global YO",
-    "validityRange": "1–7",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "≤1"
-  },
-  {
-    "country": "Indonésie",
     "data": "3 GB",
     "validity": "15",
     "price_usd": "$7.99",
@@ -157728,6 +157768,16 @@
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "2–5"
+  },
+  {
+    "country": "Indonésie",
+    "data": "1 GB",
+    "validity": "3",
+    "price_usd": "$3.89",
+    "provider": "Global YO",
+    "validityRange": "1–7",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "≤1"
   },
   {
     "country": "Indonésie",
@@ -158021,9 +158071,9 @@
   },
   {
     "country": "Severní Makedonie",
-    "data": "3 GB",
+    "data": "5 GB",
     "validity": "15",
-    "price_usd": "$8.99",
+    "price_usd": "$7.14",
     "provider": "Global YO",
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
@@ -158031,9 +158081,9 @@
   },
   {
     "country": "Severní Makedonie",
-    "data": "5 GB",
+    "data": "3 GB",
     "validity": "15",
-    "price_usd": "$7.14",
+    "price_usd": "$8.99",
     "provider": "Global YO",
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
@@ -158120,6 +158170,16 @@
     "dataRange": "≤1"
   },
   {
+    "country": "Portoriko",
+    "data": "3 GB",
+    "validity": "15",
+    "price_usd": "$10.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
     "country": "Malajsie",
     "data": "100 GB",
     "validity": "60",
@@ -158130,10 +158190,10 @@
     "dataRange": "50+"
   },
   {
-    "country": "Portoriko",
+    "country": "Katar",
     "data": "3 GB",
-    "validity": "15",
-    "price_usd": "$10.99",
+    "validity": "30",
+    "price_usd": "$59.99",
     "provider": "Global YO",
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
@@ -158156,16 +158216,6 @@
     "price_usd": "$12.59",
     "provider": "Global YO",
     "validityRange": "1–7",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
-    "country": "Katar",
-    "data": "3 GB",
-    "validity": "30",
-    "price_usd": "$59.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "2–5"
   },
@@ -158211,9 +158261,9 @@
   },
   {
     "country": "Rumunsko",
-    "data": "3 GB",
+    "data": "5 GB",
     "validity": "15",
-    "price_usd": "$7.99",
+    "price_usd": "$4.50",
     "provider": "Global YO",
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
@@ -158221,9 +158271,9 @@
   },
   {
     "country": "Rumunsko",
-    "data": "5 GB",
+    "data": "3 GB",
     "validity": "15",
-    "price_usd": "$4.50",
+    "price_usd": "$7.99",
     "provider": "Global YO",
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
@@ -158300,16 +158350,6 @@
     "dataRange": "≤1"
   },
   {
-    "country": "Mauricius",
-    "data": "20 GB",
-    "validity": "30",
-    "price_usd": "$40.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "11–20"
-  },
-  {
     "country": "Rwanda",
     "data": "3 GB",
     "validity": "15",
@@ -158318,6 +158358,16 @@
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "2–5"
+  },
+  {
+    "country": "Mauricius",
+    "data": "20 GB",
+    "validity": "30",
+    "price_usd": "$40.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "11–20"
   },
   {
     "country": "Rwanda",
@@ -158370,20 +158420,20 @@
     "dataRange": "2–5"
   },
   {
-    "country": "Afghánistán",
+    "country": "Bahrajn",
     "data": "3 GB",
     "validity": "15",
-    "price_usd": "$16.99",
+    "price_usd": "$11.99",
     "provider": "Global YO",
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "2–5"
   },
   {
-    "country": "Bahrajn",
+    "country": "Afghánistán",
     "data": "3 GB",
     "validity": "15",
-    "price_usd": "$11.99",
+    "price_usd": "$16.99",
     "provider": "Global YO",
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
@@ -158406,16 +158456,6 @@
     "price_usd": "$20.69",
     "provider": "Global YO",
     "validityRange": "1–7",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
-    "country": "Oceánie",
-    "data": "3 GB",
-    "validity": "15",
-    "price_usd": "$37.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "2–5"
   },
@@ -158470,6 +158510,16 @@
     "dataRange": "21–50"
   },
   {
+    "country": "Oceánie",
+    "data": "3 GB",
+    "validity": "15",
+    "price_usd": "$37.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
     "country": "Svatý Bartoloměj",
     "data": "1 GB",
     "validity": "3",
@@ -158478,16 +158528,6 @@
     "validityRange": "1–7",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "≤1"
-  },
-  {
-    "country": "Svatý Bartoloměj",
-    "data": "3 GB",
-    "validity": "15",
-    "price_usd": "$13.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
   },
   {
     "country": "Svatý Bartoloměj",
@@ -158508,6 +158548,16 @@
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "6–10"
+  },
+  {
+    "country": "Svatý Bartoloměj",
+    "data": "3 GB",
+    "validity": "15",
+    "price_usd": "$13.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
   },
   {
     "country": "Svatý Bartoloměj",
@@ -158760,16 +158810,6 @@
     "dataRange": "≤1"
   },
   {
-    "country": "Nový Zéland",
-    "data": "3 GB",
-    "validity": "15",
-    "price_usd": "$5.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
     "country": "Svatý Vincenc a Grenadiny",
     "data": "5 GB",
     "validity": "15",
@@ -158784,6 +158824,16 @@
     "data": "3 GB",
     "validity": "15",
     "price_usd": "$17.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
+    "country": "Nový Zéland",
+    "data": "3 GB",
+    "validity": "15",
+    "price_usd": "$5.99",
     "provider": "Global YO",
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
@@ -158932,8 +158982,8 @@
   {
     "country": "Švýcarsko",
     "data": "3 GB",
-    "validity": "15",
-    "price_usd": "$32.99",
+    "validity": "30",
+    "price_usd": "$49.99",
     "provider": "Global YO",
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
@@ -158942,8 +158992,8 @@
   {
     "country": "Švýcarsko",
     "data": "3 GB",
-    "validity": "30",
-    "price_usd": "$49.99",
+    "validity": "15",
+    "price_usd": "$32.99",
     "provider": "Global YO",
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
@@ -158980,16 +159030,6 @@
     "dataRange": "2–5"
   },
   {
-    "country": "Tunisko",
-    "data": "3 GB",
-    "validity": "3",
-    "price_usd": "$14.99",
-    "provider": "Global YO",
-    "validityRange": "1–7",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
     "country": "Afghánistán",
     "data": "5 GB",
     "validity": "15",
@@ -159012,6 +159052,16 @@
   {
     "country": "Tunisko",
     "data": "3 GB",
+    "validity": "3",
+    "price_usd": "$14.99",
+    "provider": "Global YO",
+    "validityRange": "1–7",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
+    "country": "Tunisko",
+    "data": "3 GB",
     "validity": "30",
     "price_usd": "$75.99",
     "provider": "Global YO",
@@ -159028,16 +159078,6 @@
     "validityRange": "1–7",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "≤1"
-  },
-  {
-    "country": "Tunisko",
-    "data": "3 GB",
-    "validity": "15",
-    "price_usd": "$9.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
   },
   {
     "country": "Fidži",
@@ -159088,6 +159128,16 @@
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "11–20"
+  },
+  {
+    "country": "Tunisko",
+    "data": "3 GB",
+    "validity": "15",
+    "price_usd": "$9.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
   },
   {
     "country": "Tunisko",
@@ -159201,16 +159251,6 @@
   },
   {
     "country": "Spojené království",
-    "data": "20 GB",
-    "validity": "30",
-    "price_usd": "$17.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "11–20"
-  },
-  {
-    "country": "Spojené království",
     "data": "50 GB",
     "validity": "45",
     "price_usd": "$36.49",
@@ -159228,6 +159268,16 @@
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "6–10"
+  },
+  {
+    "country": "Spojené království",
+    "data": "20 GB",
+    "validity": "30",
+    "price_usd": "$17.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "11–20"
   },
   {
     "country": "Spojené státy",
@@ -159251,16 +159301,6 @@
   },
   {
     "country": "Vanuatu",
-    "data": "3 GB",
-    "validity": "15",
-    "price_usd": "$55.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
-    "country": "Vanuatu",
     "data": "20 GB",
     "validity": "30",
     "price_usd": "$169.99",
@@ -159268,6 +159308,16 @@
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "11–20"
+  },
+  {
+    "country": "Vanuatu",
+    "data": "3 GB",
+    "validity": "15",
+    "price_usd": "$55.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
   },
   {
     "country": "Vietnam",
@@ -159531,16 +159581,6 @@
   },
   {
     "country": "Turks a Caicos",
-    "data": "3 GB",
-    "validity": "15",
-    "price_usd": "$14.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
-    "country": "Turks a Caicos",
     "data": "5 GB",
     "validity": "15",
     "price_usd": "$16.79",
@@ -159560,6 +159600,16 @@
     "dataRange": "6–10"
   },
   {
+    "country": "Turks a Caicos",
+    "data": "3 GB",
+    "validity": "15",
+    "price_usd": "$14.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
+  },
+  {
     "country": "Spojené státy",
     "data": "3 GB",
     "validity": "7",
@@ -159571,13 +159621,13 @@
   },
   {
     "country": "Spojené státy",
-    "data": "3 GB",
+    "data": "20 GB",
     "validity": "30",
-    "price_usd": "$62.99",
+    "price_usd": "$24.64",
     "provider": "Global YO",
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
+    "dataRange": "11–20"
   },
   {
     "country": "Spojené státy",
@@ -159591,13 +159641,13 @@
   },
   {
     "country": "Spojené státy",
-    "data": "20 GB",
+    "data": "3 GB",
     "validity": "30",
-    "price_usd": "$24.64",
+    "price_usd": "$62.99",
     "provider": "Global YO",
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "11–20"
+    "dataRange": "2–5"
   },
   {
     "country": "Spojené státy",
@@ -159780,16 +159830,6 @@
     "dataRange": "50+"
   },
   {
-    "country": "Japonsko",
-    "data": "1 GB",
-    "validity": "3",
-    "price_usd": "$4.89",
-    "provider": "Global YO",
-    "validityRange": "1–7",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "≤1"
-  },
-  {
     "country": "Jordánsko",
     "data": "50 GB",
     "validity": "45",
@@ -159798,6 +159838,16 @@
     "validityRange": "31–90",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "21–50"
+  },
+  {
+    "country": "Japonsko",
+    "data": "1 GB",
+    "validity": "3",
+    "price_usd": "$4.89",
+    "provider": "Global YO",
+    "validityRange": "1–7",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "≤1"
   },
   {
     "country": "Jordánsko",
@@ -159921,16 +159971,6 @@
   },
   {
     "country": "Curaçao",
-    "data": "3 GB",
-    "validity": "15",
-    "price_usd": "$17.99",
-    "provider": "Global YO",
-    "validityRange": "15–30",
-    "affiliate": "https://globalyo.pxf.io/AWJojD",
-    "dataRange": "2–5"
-  },
-  {
-    "country": "Curaçao",
     "data": "10 GB",
     "validity": "30",
     "price_usd": "$34.99",
@@ -159938,6 +159978,16 @@
     "validityRange": "15–30",
     "affiliate": "https://globalyo.pxf.io/AWJojD",
     "dataRange": "6–10"
+  },
+  {
+    "country": "Curaçao",
+    "data": "3 GB",
+    "validity": "15",
+    "price_usd": "$17.99",
+    "provider": "Global YO",
+    "validityRange": "15–30",
+    "affiliate": "https://globalyo.pxf.io/AWJojD",
+    "dataRange": "2–5"
   },
   {
     "country": "Curaçao",
